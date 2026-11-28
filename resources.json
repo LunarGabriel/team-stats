@@ -1,6 +1,19 @@
 {
-  "updated": "2026-11-26T17:53:39.639672+00:00",
+  "updated": "2026-11-28T19:22:01.859081+00:00",
   "resources": [
+    {
+      "name": "Free Schedule Template",
+      "creator": "",
+      "url": "https://vgen.co/himonarune/product/-f2u-my_tasks-stream-schedule/41171e7b-ba90-44a9-bbaa-c712d0542a29",
+      "image": "https://raw.githubusercontent.com/LunarGabriel/team-stats/main/resource_images/1576317021799321600.webp?v=1795893675",
+      "image_alt": "",
+      "tags": [
+        "Schedules"
+      ],
+      "price": "Free",
+      "shop": "VGen",
+      "posted": "2026-11-28T19:21:04.551000+00:00"
+    },
     {
       "name": "Simple Icon YCH Animation Base",
       "creator": "",
