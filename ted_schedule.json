@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29T00:12:03.205256+00:00",
+  "updated": "2026-11-30T00:12:03.181484+00:00",
   "events": [
     {
       "start": "2026-12-02T00:00:00Z",
@@ -236,6 +236,13 @@
       "start": "2027-01-28T00:00:00Z",
       "game": "WendyQuest: Legend of the Four Corner Stones",
       "title": "Are You Thristy For Sir Chicken or Frostyna?",
+      "kind": "solo",
+      "stickers": []
+    },
+    {
+      "start": "2027-01-29T00:00:00Z",
+      "game": "Milki Delivery",
+      "title": "Making Friends and Milking Cows!",
       "kind": "solo",
       "stickers": []
     }
