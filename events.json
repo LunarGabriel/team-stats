@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-26T07:45:46.381527+00:00",
+  "generated": "2026-12-01T06:47:48.306190+00:00",
   "events": [
     {
       "title": "Ai's New Upgrade & Redebut!",
@@ -31,5 +31,813 @@
       "image": "https://cdn.discordapp.com/guild-events/1570188307042672751/7c6509199dbfcf09cb5c69e5474ca9ac.png?size=512"
     }
   ],
-  "charity_streams": []
+  "charity_streams": [
+    {
+      "name": "forgemaster_nyrissa",
+      "game": "The Red Lantern",
+      "start": "2026-12-01T00:30:00+00:00",
+      "twitch": "https://www.twitch.tv/forgemaster_nyrissa",
+      "donate": "https://tiltify.com/@forgemaster-nyrissa/12-days-of-streaming-2026-for-starlight-childrens-foundation"
+    },
+    {
+      "name": "Coder",
+      "game": "Hollow Knight",
+      "start": "2026-12-01T20:30:00+00:00",
+      "twitch": "https://www.twitch.tv/codersv3",
+      "donate": "https://tiltify.com/@codersv3/12-days-of-gremlins-codersv3s-campaign"
+    },
+    {
+      "name": "Dorka",
+      "game": "Art",
+      "start": "2026-12-01T22:00:00+00:00",
+      "twitch": "https://www.twitch.tv/asesinatheorca",
+      "donate": "https://tiltify.com/@asesina-the-dorka/12-days-of-dorkas",
+      "sticker": "stickers/dorka.png?v=c8e895e71344"
+    },
+    {
+      "name": "Fretty",
+      "game": "American Truck Simulator",
+      "start": "2026-12-02T00:00:00+00:00",
+      "twitch": "https://www.twitch.tv/frettyvt",
+      "donate": "https://tiltify.com/+thegremlinsquad/12-days-of-gremlins",
+      "sticker": "stickers/fretty.png?v=133bb75a10a1"
+    },
+    {
+      "name": "Ted",
+      "game": "Dead by Daylight",
+      "start": "2026-12-02T00:00:00+00:00",
+      "twitch": "https://www.twitch.tv/tedturtle21",
+      "donate": "https://tiltify.com/@tedturtle21/fundraiser-for-12-days-of-streaming-2026",
+      "sticker": "stickers/ted.png?v=b8d39346f970"
+    },
+    {
+      "name": "forgemaster_nyrissa",
+      "game": "Spirit of the North",
+      "start": "2026-12-02T00:30:00+00:00",
+      "twitch": "https://www.twitch.tv/forgemaster_nyrissa",
+      "donate": "https://tiltify.com/@forgemaster-nyrissa/12-days-of-streaming-2026-for-starlight-childrens-foundation"
+    },
+    {
+      "name": "Sulphuros Samsara",
+      "game": "Soul Axiom Rebooted",
+      "start": "2026-12-02T01:00:00+00:00",
+      "twitch": "https://www.twitch.tv/sulphuros_samsara",
+      "donate": "https://tiltify.com/@sulphuros/sulphuros-samsaras-12-days-of-streaming"
+    },
+    {
+      "name": "Alk",
+      "game": "MS Paint Stream",
+      "start": "2026-12-02T01:00:00+00:00",
+      "twitch": "https://www.twitch.tv/alklaine",
+      "donate": "https://tiltify.com/@alklaine/alks-12-days-of-gremlins",
+      "sticker": "stickers/alk.png?v=fb3bb329e987"
+    },
+    {
+      "name": "Grave",
+      "game": "Moomintroll",
+      "start": "2026-12-02T02:00:00+00:00",
+      "twitch": "https://www.twitch.tv/grave_phase",
+      "donate": "https://tiltify.com/@grave-phase/12-days-of-grave",
+      "sticker": "stickers/grave.png?v=f42506573bd0"
+    },
+    {
+      "name": "Lunar",
+      "game": "The Sinking City",
+      "start": "2026-12-02T02:30:00+00:00",
+      "twitch": "https://www.twitch.tv/lunargabriel",
+      "donate": "https://tiltify.com/+thegremlinsquad/12-days-of-gremlins",
+      "sticker": "stickers/lunar.png?v=c26db41e5af8"
+    },
+    {
+      "name": "Dorka",
+      "game": "Holiday Indie Horror Games",
+      "start": "2026-12-02T22:00:00+00:00",
+      "twitch": "https://www.twitch.tv/asesinatheorca",
+      "donate": "https://tiltify.com/@asesina-the-dorka/12-days-of-dorkas",
+      "sticker": "stickers/dorka.png?v=c8e895e71344"
+    },
+    {
+      "name": "Ai",
+      "game": "Pragmata",
+      "start": "2026-12-02T23:00:00+00:00",
+      "twitch": "https://www.twitch.tv/a_i_42",
+      "donate": "https://tiltify.com/@a-i-42/fundraiser-for-12-days-of-streaming-2026",
+      "sticker": "stickers/ai.png?v=8f8be78b9fd9"
+    },
+    {
+      "name": "Coder",
+      "game": "Luigi's Mansion!",
+      "start": "2026-12-02T23:00:00+00:00",
+      "twitch": "https://www.twitch.tv/codersv3",
+      "donate": "https://tiltify.com/@codersv3/12-days-of-gremlins-codersv3s-campaign"
+    },
+    {
+      "name": "Fretty",
+      "game": "American Truck Simulator",
+      "start": "2026-12-03T00:00:00+00:00",
+      "twitch": "https://www.twitch.tv/frettyvt",
+      "donate": "https://tiltify.com/+thegremlinsquad/12-days-of-gremlins",
+      "sticker": "stickers/fretty.png?v=133bb75a10a1"
+    },
+    {
+      "name": "Ted",
+      "game": "Apple Crumble",
+      "start": "2026-12-03T00:00:00+00:00",
+      "twitch": "https://www.twitch.tv/tedturtle21",
+      "donate": "https://tiltify.com/@tedturtle21/fundraiser-for-12-days-of-streaming-2026",
+      "sticker": "stickers/ted.png?v=b8d39346f970"
+    },
+    {
+      "name": "forgemaster_nyrissa",
+      "game": "Spirit of the North",
+      "start": "2026-12-03T00:30:00+00:00",
+      "twitch": "https://www.twitch.tv/forgemaster_nyrissa",
+      "donate": "https://tiltify.com/@forgemaster-nyrissa/12-days-of-streaming-2026-for-starlight-childrens-foundation"
+    },
+    {
+      "name": "Sulphuros Samsara",
+      "game": "Soul Axiom Rebooted",
+      "start": "2026-12-03T01:00:00+00:00",
+      "twitch": "https://www.twitch.tv/sulphuros_samsara",
+      "donate": "https://tiltify.com/@sulphuros/sulphuros-samsaras-12-days-of-streaming"
+    },
+    {
+      "name": "Grave",
+      "game": ".HACK//G.U. Last Recode",
+      "start": "2026-12-03T02:00:00+00:00",
+      "twitch": "https://www.twitch.tv/grave_phase",
+      "donate": "https://tiltify.com/@grave-phase/12-days-of-grave",
+      "sticker": "stickers/grave.png?v=f42506573bd0"
+    },
+    {
+      "name": "Raye",
+      "game": "Dressmaker",
+      "start": "2026-12-03T03:00:00+00:00",
+      "twitch": "https://www.twitch.tv/rayedemon",
+      "donate": "https://tiltify.com/@rayedemon/12-days-of-gremlins",
+      "sticker": "stickers/raye.png?v=92eea957c092"
+    },
+    {
+      "name": "Ai",
+      "game": "Borderlands 4",
+      "start": "2026-12-03T20:00:00+00:00",
+      "twitch": "https://www.twitch.tv/a_i_42",
+      "donate": "https://tiltify.com/@a-i-42/fundraiser-for-12-days-of-streaming-2026",
+      "sticker": "stickers/ai.png?v=8f8be78b9fd9"
+    },
+    {
+      "name": "Coder",
+      "game": "Firewatch!",
+      "start": "2026-12-03T20:30:00+00:00",
+      "twitch": "https://www.twitch.tv/codersv3",
+      "donate": "https://tiltify.com/@codersv3/12-days-of-gremlins-codersv3s-campaign"
+    },
+    {
+      "name": "Dorka",
+      "game": "Art",
+      "start": "2026-12-03T22:00:00+00:00",
+      "twitch": "https://www.twitch.tv/asesinatheorca",
+      "donate": "https://tiltify.com/@asesina-the-dorka/12-days-of-dorkas",
+      "sticker": "stickers/dorka.png?v=c8e895e71344"
+    },
+    {
+      "name": "Ted",
+      "game": "Susu 99",
+      "start": "2026-12-04T00:00:00+00:00",
+      "twitch": "https://www.twitch.tv/tedturtle21",
+      "donate": "https://tiltify.com/@tedturtle21/fundraiser-for-12-days-of-streaming-2026",
+      "sticker": "stickers/ted.png?v=b8d39346f970"
+    },
+    {
+      "name": "forgemaster_nyrissa",
+      "game": "A Good Snowman Is Hard To Build",
+      "start": "2026-12-04T00:30:00+00:00",
+      "twitch": "https://www.twitch.tv/forgemaster_nyrissa",
+      "donate": "https://tiltify.com/@forgemaster-nyrissa/12-days-of-streaming-2026-for-starlight-childrens-foundation"
+    },
+    {
+      "name": "Sulphuros Samsara",
+      "game": "Soul Axiom Rebooted",
+      "start": "2026-12-04T01:00:00+00:00",
+      "twitch": "https://www.twitch.tv/sulphuros_samsara",
+      "donate": "https://tiltify.com/@sulphuros/sulphuros-samsaras-12-days-of-streaming"
+    },
+    {
+      "name": "Grave",
+      "game": "Flipping is Hard",
+      "start": "2026-12-04T02:00:00+00:00",
+      "twitch": "https://www.twitch.tv/grave_phase",
+      "donate": "https://tiltify.com/@grave-phase/12-days-of-grave",
+      "sticker": "stickers/grave.png?v=f42506573bd0"
+    },
+    {
+      "name": "Lunar",
+      "game": "We Were Here",
+      "start": "2026-12-04T02:30:00+00:00",
+      "twitch": "https://www.twitch.tv/lunargabriel",
+      "donate": "https://tiltify.com/+thegremlinsquad/12-days-of-gremlins",
+      "sticker": "stickers/lunar.png?v=c26db41e5af8"
+    },
+    {
+      "name": "Alk",
+      "game": "We Were Here w/ Lunar!",
+      "start": "2026-12-04T02:30:00+00:00",
+      "twitch": "https://www.twitch.tv/alklaine",
+      "donate": "https://tiltify.com/@alklaine/alks-12-days-of-gremlins",
+      "sticker": "stickers/alk.png?v=fb3bb329e987"
+    },
+    {
+      "name": "Dorka",
+      "game": "Generation Zero",
+      "start": "2026-12-04T21:00:00+00:00",
+      "twitch": "https://www.twitch.tv/asesinatheorca",
+      "donate": "https://tiltify.com/@asesina-the-dorka/12-days-of-dorkas",
+      "sticker": "stickers/dorka.png?v=c8e895e71344"
+    },
+    {
+      "name": "Coder",
+      "game": "Marvel Rivals!",
+      "start": "2026-12-04T23:00:00+00:00",
+      "twitch": "https://www.twitch.tv/codersv3",
+      "donate": "https://tiltify.com/@codersv3/12-days-of-gremlins-codersv3s-campaign"
+    },
+    {
+      "name": "Fretty",
+      "game": "American Truck Simulator",
+      "start": "2026-12-05T00:00:00+00:00",
+      "twitch": "https://www.twitch.tv/frettyvt",
+      "donate": "https://tiltify.com/+thegremlinsquad/12-days-of-gremlins",
+      "sticker": "stickers/fretty.png?v=133bb75a10a1"
+    },
+    {
+      "name": "Grave",
+      "game": "DragonBall Xenoverse 2",
+      "start": "2026-12-05T00:00:00+00:00",
+      "twitch": "https://www.twitch.tv/grave_phase",
+      "donate": "https://tiltify.com/@grave-phase/12-days-of-grave",
+      "sticker": "stickers/grave.png?v=f42506573bd0"
+    },
+    {
+      "name": "Ai",
+      "game": "Dragon Ball Z Xenoverse 2",
+      "start": "2026-12-05T00:00:00+00:00",
+      "twitch": "https://www.twitch.tv/a_i_42",
+      "donate": "https://tiltify.com/@a-i-42/fundraiser-for-12-days-of-streaming-2026",
+      "sticker": "stickers/ai.png?v=8f8be78b9fd9"
+    },
+    {
+      "name": "Ted",
+      "game": "Dead by Daylight",
+      "start": "2026-12-05T00:00:00+00:00",
+      "twitch": "https://www.twitch.tv/tedturtle21",
+      "donate": "https://tiltify.com/@tedturtle21/fundraiser-for-12-days-of-streaming-2026",
+      "sticker": "stickers/ted.png?v=b8d39346f970"
+    },
+    {
+      "name": "forgemaster_nyrissa",
+      "game": "Spirit of the North 2",
+      "start": "2026-12-05T00:30:00+00:00",
+      "twitch": "https://www.twitch.tv/forgemaster_nyrissa",
+      "donate": "https://tiltify.com/@forgemaster-nyrissa/12-days-of-streaming-2026-for-starlight-childrens-foundation"
+    },
+    {
+      "name": "Sulphuros Samsara",
+      "game": "Inscryption - Kaycee's Mod",
+      "start": "2026-12-05T01:00:00+00:00",
+      "twitch": "https://www.twitch.tv/sulphuros_samsara",
+      "donate": "https://tiltify.com/@sulphuros/sulphuros-samsaras-12-days-of-streaming"
+    },
+    {
+      "name": "Lunar",
+      "game": "Dreadmoor",
+      "start": "2026-12-05T02:30:00+00:00",
+      "twitch": "https://www.twitch.tv/lunargabriel",
+      "donate": "https://tiltify.com/+thegremlinsquad/12-days-of-gremlins",
+      "sticker": "stickers/lunar.png?v=c26db41e5af8"
+    },
+    {
+      "name": "Raye",
+      "game": "Good Pizza Great Pizza",
+      "start": "2026-12-05T03:00:00+00:00",
+      "twitch": "https://www.twitch.tv/rayedemon",
+      "donate": "https://tiltify.com/@rayedemon/12-days-of-gremlins",
+      "sticker": "stickers/raye.png?v=92eea957c092"
+    },
+    {
+      "name": "Coder",
+      "game": "Echoes of Wisdom!",
+      "start": "2026-12-05T17:00:00+00:00",
+      "twitch": "https://www.twitch.tv/codersv3",
+      "donate": "https://tiltify.com/@codersv3/12-days-of-gremlins-codersv3s-campaign"
+    },
+    {
+      "name": "Dorka",
+      "game": "Gartic Phone Community Night",
+      "start": "2026-12-05T21:00:00+00:00",
+      "twitch": "https://www.twitch.tv/asesinatheorca",
+      "donate": "https://tiltify.com/@asesina-the-dorka/12-days-of-dorkas",
+      "sticker": "stickers/dorka.png?v=c8e895e71344"
+    },
+    {
+      "name": "Raye",
+      "game": "Two Point Hospital",
+      "start": "2026-12-05T21:00:00+00:00",
+      "twitch": "https://www.twitch.tv/rayedemon",
+      "donate": "https://tiltify.com/@rayedemon/12-days-of-gremlins",
+      "sticker": "stickers/raye.png?v=92eea957c092"
+    },
+    {
+      "name": "Sulphuros Samsara",
+      "game": "PokeRogue",
+      "start": "2026-12-06T01:00:00+00:00",
+      "twitch": "https://www.twitch.tv/sulphuros_samsara",
+      "donate": "https://tiltify.com/@sulphuros/sulphuros-samsaras-12-days-of-streaming"
+    },
+    {
+      "name": "Grave",
+      "game": "Sonic '06",
+      "start": "2026-12-06T02:00:00+00:00",
+      "twitch": "https://www.twitch.tv/grave_phase",
+      "donate": "https://tiltify.com/@grave-phase/12-days-of-grave",
+      "sticker": "stickers/grave.png?v=f42506573bd0"
+    },
+    {
+      "name": "Lunar",
+      "game": "Dreadmoor",
+      "start": "2026-12-06T02:30:00+00:00",
+      "twitch": "https://www.twitch.tv/lunargabriel",
+      "donate": "https://tiltify.com/+thegremlinsquad/12-days-of-gremlins",
+      "sticker": "stickers/lunar.png?v=c26db41e5af8"
+    },
+    {
+      "name": "Spidey",
+      "game": "Invoykr",
+      "start": "2026-12-06T05:00:00+00:00",
+      "twitch": "https://www.twitch.tv/blkspidey",
+      "donate": "https://tiltify.com/@blkspidey/fundraiser-for-12-days-of-streaming-2026",
+      "sticker": "stickers/spidey.png?v=2fe5f9e39886"
+    },
+    {
+      "name": "Ai",
+      "game": "Invokyr",
+      "start": "2026-12-06T05:00:00+00:00",
+      "twitch": "https://www.twitch.tv/a_i_42",
+      "donate": "https://tiltify.com/@a-i-42/fundraiser-for-12-days-of-streaming-2026",
+      "sticker": "stickers/ai.png?v=8f8be78b9fd9"
+    },
+    {
+      "name": "Dorka",
+      "game": "TattleTail",
+      "start": "2026-12-06T21:00:00+00:00",
+      "twitch": "https://www.twitch.tv/asesinatheorca",
+      "donate": "https://tiltify.com/@asesina-the-dorka/12-days-of-dorkas",
+      "sticker": "stickers/dorka.png?v=c8e895e71344"
+    },
+    {
+      "name": "Lunar",
+      "game": "Sledding Game",
+      "start": "2026-12-07T00:00:00+00:00",
+      "twitch": "https://www.twitch.tv/lunargabriel",
+      "donate": "https://tiltify.com/+thegremlinsquad/12-days-of-gremlins",
+      "sticker": "stickers/lunar.png?v=c26db41e5af8"
+    },
+    {
+      "name": "Grave",
+      "game": "Sledding Game",
+      "start": "2026-12-07T00:00:00+00:00",
+      "twitch": "https://www.twitch.tv/grave_phase",
+      "donate": "https://tiltify.com/@grave-phase/12-days-of-grave",
+      "sticker": "stickers/grave.png?v=f42506573bd0"
+    },
+    {
+      "name": "Raye",
+      "game": "Sledding Game",
+      "start": "2026-12-07T00:00:00+00:00",
+      "twitch": "https://www.twitch.tv/rayedemon",
+      "donate": "https://tiltify.com/@rayedemon/12-days-of-gremlins",
+      "sticker": "stickers/raye.png?v=92eea957c092"
+    },
+    {
+      "name": "forgemaster_nyrissa",
+      "game": "The Pale Beyond",
+      "start": "2026-12-07T00:30:00+00:00",
+      "twitch": "https://www.twitch.tv/forgemaster_nyrissa",
+      "donate": "https://tiltify.com/@forgemaster-nyrissa/12-days-of-streaming-2026-for-starlight-childrens-foundation"
+    },
+    {
+      "name": "Sulphuros Samsara",
+      "game": "Slay the Spire II",
+      "start": "2026-12-07T01:00:00+00:00",
+      "twitch": "https://www.twitch.tv/sulphuros_samsara",
+      "donate": "https://tiltify.com/@sulphuros/sulphuros-samsaras-12-days-of-streaming"
+    },
+    {
+      "name": "Dorka",
+      "game": "Solo Bake or Die Speedrun",
+      "start": "2026-12-07T22:00:00+00:00",
+      "twitch": "https://www.twitch.tv/asesinatheorca",
+      "donate": "https://tiltify.com/@asesina-the-dorka/12-days-of-dorkas",
+      "sticker": "stickers/dorka.png?v=c8e895e71344"
+    },
+    {
+      "name": "Coder",
+      "game": "RainCode+",
+      "start": "2026-12-07T22:00:00+00:00",
+      "twitch": "https://www.twitch.tv/codersv3",
+      "donate": "https://tiltify.com/@codersv3/12-days-of-gremlins-codersv3s-campaign"
+    },
+    {
+      "name": "Fretty",
+      "game": "American Truck Simulator",
+      "start": "2026-12-08T00:00:00+00:00",
+      "twitch": "https://www.twitch.tv/frettyvt",
+      "donate": "https://tiltify.com/+thegremlinsquad/12-days-of-gremlins",
+      "sticker": "stickers/fretty.png?v=133bb75a10a1"
+    },
+    {
+      "name": "Ted",
+      "game": "No Man's Sky",
+      "start": "2026-12-08T00:00:00+00:00",
+      "twitch": "https://www.twitch.tv/tedturtle21",
+      "donate": "https://tiltify.com/@tedturtle21/fundraiser-for-12-days-of-streaming-2026",
+      "sticker": "stickers/ted.png?v=b8d39346f970"
+    },
+    {
+      "name": "forgemaster_nyrissa",
+      "game": "The Pale Beyond",
+      "start": "2026-12-08T00:30:00+00:00",
+      "twitch": "https://www.twitch.tv/forgemaster_nyrissa",
+      "donate": "https://tiltify.com/@forgemaster-nyrissa/12-days-of-streaming-2026-for-starlight-childrens-foundation"
+    },
+    {
+      "name": "Sulphuros Samsara",
+      "game": "Slay the Spire II",
+      "start": "2026-12-08T01:00:00+00:00",
+      "twitch": "https://www.twitch.tv/sulphuros_samsara",
+      "donate": "https://tiltify.com/@sulphuros/sulphuros-samsaras-12-days-of-streaming"
+    },
+    {
+      "name": "Lunar",
+      "game": "Project Zomboid",
+      "start": "2026-12-08T02:00:00+00:00",
+      "twitch": "https://www.twitch.tv/lunargabriel",
+      "donate": "https://tiltify.com/+thegremlinsquad/12-days-of-gremlins",
+      "sticker": "stickers/lunar.png?v=c26db41e5af8"
+    },
+    {
+      "name": "Grave",
+      "game": "Project Zomboid",
+      "start": "2026-12-08T02:00:00+00:00",
+      "twitch": "https://www.twitch.tv/grave_phase",
+      "donate": "https://tiltify.com/@grave-phase/12-days-of-grave",
+      "sticker": "stickers/grave.png?v=f42506573bd0"
+    },
+    {
+      "name": "Spidey",
+      "game": "Project Zomboid",
+      "start": "2026-12-08T02:00:00+00:00",
+      "twitch": "https://www.twitch.tv/blkspidey",
+      "donate": "https://tiltify.com/@blkspidey/fundraiser-for-12-days-of-streaming-2026",
+      "sticker": "stickers/spidey.png?v=2fe5f9e39886"
+    },
+    {
+      "name": "Raye",
+      "game": "Project Zomboid",
+      "start": "2026-12-08T02:00:00+00:00",
+      "twitch": "https://www.twitch.tv/rayedemon",
+      "donate": "https://tiltify.com/@rayedemon/12-days-of-gremlins",
+      "sticker": "stickers/raye.png?v=92eea957c092"
+    },
+    {
+      "name": "Dorka",
+      "game": "Baking Viewers as Cookies",
+      "start": "2026-12-08T22:00:00+00:00",
+      "twitch": "https://www.twitch.tv/asesinatheorca",
+      "donate": "https://tiltify.com/@asesina-the-dorka/12-days-of-dorkas",
+      "sticker": "stickers/dorka.png?v=c8e895e71344"
+    },
+    {
+      "name": "Coder",
+      "game": "Marvel Rivals!",
+      "start": "2026-12-08T23:00:00+00:00",
+      "twitch": "https://www.twitch.tv/codersv3",
+      "donate": "https://tiltify.com/@codersv3/12-days-of-gremlins-codersv3s-campaign"
+    },
+    {
+      "name": "Fretty",
+      "game": "American Truck Simulator",
+      "start": "2026-12-09T00:00:00+00:00",
+      "twitch": "https://www.twitch.tv/frettyvt",
+      "donate": "https://tiltify.com/+thegremlinsquad/12-days-of-gremlins",
+      "sticker": "stickers/fretty.png?v=133bb75a10a1"
+    },
+    {
+      "name": "Spidey",
+      "game": "Parasite Eve",
+      "start": "2026-12-09T00:00:00+00:00",
+      "twitch": "https://www.twitch.tv/blkspidey",
+      "donate": "https://tiltify.com/@blkspidey/fundraiser-for-12-days-of-streaming-2026",
+      "sticker": "stickers/spidey.png?v=2fe5f9e39886"
+    },
+    {
+      "name": "Ted",
+      "game": "Peak Collab",
+      "start": "2026-12-09T00:00:00+00:00",
+      "twitch": "https://www.twitch.tv/tedturtle21",
+      "donate": "https://tiltify.com/@tedturtle21/fundraiser-for-12-days-of-streaming-2026",
+      "sticker": "stickers/ted.png?v=b8d39346f970"
+    },
+    {
+      "name": "forgemaster_nyrissa",
+      "game": "Penguin Helper",
+      "start": "2026-12-09T00:30:00+00:00",
+      "twitch": "https://www.twitch.tv/forgemaster_nyrissa",
+      "donate": "https://tiltify.com/@forgemaster-nyrissa/12-days-of-streaming-2026-for-starlight-childrens-foundation"
+    },
+    {
+      "name": "Sulphuros Samsara",
+      "game": "PokeRogue",
+      "start": "2026-12-09T01:00:00+00:00",
+      "twitch": "https://www.twitch.tv/sulphuros_samsara",
+      "donate": "https://tiltify.com/@sulphuros/sulphuros-samsaras-12-days-of-streaming"
+    },
+    {
+      "name": "Alk",
+      "game": "MS Paint Stream",
+      "start": "2026-12-09T01:00:00+00:00",
+      "twitch": "https://www.twitch.tv/alklaine",
+      "donate": "https://tiltify.com/@alklaine/alks-12-days-of-gremlins",
+      "sticker": "stickers/alk.png?v=fb3bb329e987"
+    },
+    {
+      "name": "Raye",
+      "game": "Funnel Runners",
+      "start": "2026-12-09T02:00:00+00:00",
+      "twitch": "https://www.twitch.tv/rayedemon",
+      "donate": "https://tiltify.com/@rayedemon/12-days-of-gremlins",
+      "sticker": "stickers/raye.png?v=92eea957c092"
+    },
+    {
+      "name": "Lunar",
+      "game": "The Sinking City",
+      "start": "2026-12-09T02:30:00+00:00",
+      "twitch": "https://www.twitch.tv/lunargabriel",
+      "donate": "https://tiltify.com/+thegremlinsquad/12-days-of-gremlins",
+      "sticker": "stickers/lunar.png?v=c26db41e5af8"
+    },
+    {
+      "name": "Fretty",
+      "game": "American Truck Simulator",
+      "start": "2026-12-10T00:00:00+00:00",
+      "twitch": "https://www.twitch.tv/frettyvt",
+      "donate": "https://tiltify.com/+thegremlinsquad/12-days-of-gremlins",
+      "sticker": "stickers/fretty.png?v=133bb75a10a1"
+    },
+    {
+      "name": "Ted",
+      "game": "Winter Whiskers",
+      "start": "2026-12-10T00:00:00+00:00",
+      "twitch": "https://www.twitch.tv/tedturtle21",
+      "donate": "https://tiltify.com/@tedturtle21/fundraiser-for-12-days-of-streaming-2026",
+      "sticker": "stickers/ted.png?v=b8d39346f970"
+    },
+    {
+      "name": "forgemaster_nyrissa",
+      "game": "Moomintroll: Winter's Warmth",
+      "start": "2026-12-10T00:30:00+00:00",
+      "twitch": "https://www.twitch.tv/forgemaster_nyrissa",
+      "donate": "https://tiltify.com/@forgemaster-nyrissa/12-days-of-streaming-2026-for-starlight-childrens-foundation"
+    },
+    {
+      "name": "Sulphuros Samsara",
+      "game": "Inscryption - Kaycee's Mod",
+      "start": "2026-12-10T01:00:00+00:00",
+      "twitch": "https://www.twitch.tv/sulphuros_samsara",
+      "donate": "https://tiltify.com/@sulphuros/sulphuros-samsaras-12-days-of-streaming"
+    },
+    {
+      "name": "Raye",
+      "game": "Dressmaker",
+      "start": "2026-12-10T03:00:00+00:00",
+      "twitch": "https://www.twitch.tv/rayedemon",
+      "donate": "https://tiltify.com/@rayedemon/12-days-of-gremlins",
+      "sticker": "stickers/raye.png?v=92eea957c092"
+    },
+    {
+      "name": "Coder",
+      "game": "Bloons Tower Defense 6!",
+      "start": "2026-12-10T19:00:00+00:00",
+      "twitch": "https://www.twitch.tv/codersv3",
+      "donate": "https://tiltify.com/@codersv3/12-days-of-gremlins-codersv3s-campaign"
+    },
+    {
+      "name": "Fretty",
+      "game": "American Truck Simulator",
+      "start": "2026-12-11T00:00:00+00:00",
+      "twitch": "https://www.twitch.tv/frettyvt",
+      "donate": "https://tiltify.com/+thegremlinsquad/12-days-of-gremlins",
+      "sticker": "stickers/fretty.png?v=133bb75a10a1"
+    },
+    {
+      "name": "Grave",
+      "game": "The Game Awards!",
+      "start": "2026-12-11T00:00:00+00:00",
+      "twitch": "https://www.twitch.tv/grave_phase",
+      "donate": "https://tiltify.com/@grave-phase/12-days-of-grave",
+      "sticker": "stickers/grave.png?v=f42506573bd0"
+    },
+    {
+      "name": "Spidey",
+      "game": "Gunfire Reborn/LORT",
+      "start": "2026-12-11T00:00:00+00:00",
+      "twitch": "https://www.twitch.tv/blkspidey",
+      "donate": "https://tiltify.com/@blkspidey/fundraiser-for-12-days-of-streaming-2026",
+      "sticker": "stickers/spidey.png?v=2fe5f9e39886"
+    },
+    {
+      "name": "Ted",
+      "game": "Final Fantasy VII Remake",
+      "start": "2026-12-11T00:00:00+00:00",
+      "twitch": "https://www.twitch.tv/tedturtle21",
+      "donate": "https://tiltify.com/@tedturtle21/fundraiser-for-12-days-of-streaming-2026",
+      "sticker": "stickers/ted.png?v=b8d39346f970"
+    },
+    {
+      "name": "Alk",
+      "game": "The Game Awars w/ Grave!",
+      "start": "2026-12-11T00:00:00+00:00",
+      "twitch": "https://www.twitch.tv/alklaine",
+      "donate": "https://tiltify.com/@alklaine/alks-12-days-of-gremlins",
+      "sticker": "stickers/alk.png?v=fb3bb329e987"
+    },
+    {
+      "name": "forgemaster_nyrissa",
+      "game": "Moomintroll: Winter's Warmth",
+      "start": "2026-12-11T00:30:00+00:00",
+      "twitch": "https://www.twitch.tv/forgemaster_nyrissa",
+      "donate": "https://tiltify.com/@forgemaster-nyrissa/12-days-of-streaming-2026-for-starlight-childrens-foundation"
+    },
+    {
+      "name": "Sulphuros Samsara",
+      "game": "Soul Axiom Rebooted",
+      "start": "2026-12-11T01:00:00+00:00",
+      "twitch": "https://www.twitch.tv/sulphuros_samsara",
+      "donate": "https://tiltify.com/@sulphuros/sulphuros-samsaras-12-days-of-streaming"
+    },
+    {
+      "name": "Lunar",
+      "game": "Bloodborne",
+      "start": "2026-12-11T02:30:00+00:00",
+      "twitch": "https://www.twitch.tv/lunargabriel",
+      "donate": "https://tiltify.com/+thegremlinsquad/12-days-of-gremlins",
+      "sticker": "stickers/lunar.png?v=c26db41e5af8"
+    },
+    {
+      "name": "Dorka",
+      "game": "Crimson Snow",
+      "start": "2026-12-11T21:00:00+00:00",
+      "twitch": "https://www.twitch.tv/asesinatheorca",
+      "donate": "https://tiltify.com/@asesina-the-dorka/12-days-of-dorkas",
+      "sticker": "stickers/dorka.png?v=c8e895e71344"
+    },
+    {
+      "name": "Coder",
+      "game": "Echoes of Wisdom!",
+      "start": "2026-12-11T22:00:00+00:00",
+      "twitch": "https://www.twitch.tv/codersv3",
+      "donate": "https://tiltify.com/@codersv3/12-days-of-gremlins-codersv3s-campaign"
+    },
+    {
+      "name": "Raye",
+      "game": "REPO",
+      "start": "2026-12-11T23:00:00+00:00",
+      "twitch": "https://www.twitch.tv/rayedemon",
+      "donate": "https://tiltify.com/@rayedemon/12-days-of-gremlins",
+      "sticker": "stickers/raye.png?v=92eea957c092"
+    },
+    {
+      "name": "Fretty",
+      "game": "American Truck Simulator",
+      "start": "2026-12-12T00:00:00+00:00",
+      "twitch": "https://www.twitch.tv/frettyvt",
+      "donate": "https://tiltify.com/+thegremlinsquad/12-days-of-gremlins",
+      "sticker": "stickers/fretty.png?v=133bb75a10a1"
+    },
+    {
+      "name": "Grave",
+      "game": "Geno Kids",
+      "start": "2026-12-12T00:00:00+00:00",
+      "twitch": "https://www.twitch.tv/grave_phase",
+      "donate": "https://tiltify.com/@grave-phase/12-days-of-grave",
+      "sticker": "stickers/grave.png?v=f42506573bd0"
+    },
+    {
+      "name": "Spidey",
+      "game": "Abyssus",
+      "start": "2026-12-12T00:00:00+00:00",
+      "twitch": "https://www.twitch.tv/blkspidey",
+      "donate": "https://tiltify.com/@blkspidey/fundraiser-for-12-days-of-streaming-2026",
+      "sticker": "stickers/spidey.png?v=2fe5f9e39886"
+    },
+    {
+      "name": "Ted",
+      "game": "Dead by Daylight",
+      "start": "2026-12-12T00:00:00+00:00",
+      "twitch": "https://www.twitch.tv/tedturtle21",
+      "donate": "https://tiltify.com/@tedturtle21/fundraiser-for-12-days-of-streaming-2026",
+      "sticker": "stickers/ted.png?v=b8d39346f970"
+    },
+    {
+      "name": "forgemaster_nyrissa",
+      "game": "Community Valheim!",
+      "start": "2026-12-12T00:30:00+00:00",
+      "twitch": "https://www.twitch.tv/forgemaster_nyrissa",
+      "donate": "https://tiltify.com/@forgemaster-nyrissa/12-days-of-streaming-2026-for-starlight-childrens-foundation"
+    },
+    {
+      "name": "Sulphuros Samsara",
+      "game": "Soul Axiom Rebooted",
+      "start": "2026-12-12T01:00:00+00:00",
+      "twitch": "https://www.twitch.tv/sulphuros_samsara",
+      "donate": "https://tiltify.com/@sulphuros/sulphuros-samsaras-12-days-of-streaming"
+    },
+    {
+      "name": "Alk",
+      "game": "MS Paint Stream",
+      "start": "2026-12-12T01:00:00+00:00",
+      "twitch": "https://www.twitch.tv/alklaine",
+      "donate": "https://tiltify.com/@alklaine/alks-12-days-of-gremlins",
+      "sticker": "stickers/alk.png?v=fb3bb329e987"
+    },
+    {
+      "name": "Lunar",
+      "game": "Bloodborne",
+      "start": "2026-12-12T02:30:00+00:00",
+      "twitch": "https://www.twitch.tv/lunargabriel",
+      "donate": "https://tiltify.com/+thegremlinsquad/12-days-of-gremlins",
+      "sticker": "stickers/lunar.png?v=c26db41e5af8"
+    },
+    {
+      "name": "Coder",
+      "game": "Game/Incentive Day!",
+      "start": "2026-12-12T15:00:00+00:00",
+      "twitch": "https://www.twitch.tv/codersv3",
+      "donate": "https://tiltify.com/@codersv3/12-days-of-gremlins-codersv3s-campaign"
+    },
+    {
+      "name": "Dorka",
+      "game": "Generation Zero 1 Vs 3",
+      "start": "2026-12-12T21:00:00+00:00",
+      "twitch": "https://www.twitch.tv/asesinatheorca",
+      "donate": "https://tiltify.com/@asesina-the-dorka/12-days-of-dorkas",
+      "sticker": "stickers/dorka.png?v=c8e895e71344"
+    },
+    {
+      "name": "Raye",
+      "game": "Two Point Hospital",
+      "start": "2026-12-12T21:00:00+00:00",
+      "twitch": "https://www.twitch.tv/rayedemon",
+      "donate": "https://tiltify.com/@rayedemon/12-days-of-gremlins",
+      "sticker": "stickers/raye.png?v=92eea957c092"
+    },
+    {
+      "name": "Ted",
+      "game": "No Man's Sky",
+      "start": "2026-12-12T22:00:00+00:00",
+      "twitch": "https://www.twitch.tv/tedturtle21",
+      "donate": "https://tiltify.com/@tedturtle21/fundraiser-for-12-days-of-streaming-2026",
+      "sticker": "stickers/ted.png?v=b8d39346f970"
+    },
+    {
+      "name": "Sulphuros Samsara",
+      "game": "Soul Axiom Rebooted",
+      "start": "2026-12-13T01:00:00+00:00",
+      "twitch": "https://www.twitch.tv/sulphuros_samsara",
+      "donate": "https://tiltify.com/@sulphuros/sulphuros-samsaras-12-days-of-streaming"
+    },
+    {
+      "name": "Spidey",
+      "game": "Gravhounds",
+      "start": "2026-12-13T02:00:00+00:00",
+      "twitch": "https://www.twitch.tv/blkspidey",
+      "donate": "https://tiltify.com/@blkspidey/fundraiser-for-12-days-of-streaming-2026",
+      "sticker": "stickers/spidey.png?v=2fe5f9e39886"
+    },
+    {
+      "name": "Lunar",
+      "game": "Bloodborne",
+      "start": "2026-12-13T02:30:00+00:00",
+      "twitch": "https://www.twitch.tv/lunargabriel",
+      "donate": "https://tiltify.com/+thegremlinsquad/12-days-of-gremlins",
+      "sticker": "stickers/lunar.png?v=c26db41e5af8"
+    },
+    {
+      "name": "Grave",
+      "game": "RV There Yet",
+      "start": "2026-12-13T05:00:00+00:00",
+      "twitch": "https://www.twitch.tv/grave_phase",
+      "donate": "https://tiltify.com/@grave-phase/12-days-of-grave",
+      "sticker": "stickers/grave.png?v=f42506573bd0"
+    }
+  ]
 }
