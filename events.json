@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-01T12:39:37.771785+00:00",
+  "generated": "2026-12-01T17:42:15.488600+00:00",
   "events": [
     {
       "title": "Ai's New Upgrade & Redebut!",
@@ -69,6 +69,14 @@
       "start": "2026-12-02T00:30:00+00:00",
       "twitch": "https://www.twitch.tv/forgemaster_nyrissa",
       "donate": "https://tiltify.com/@forgemaster-nyrissa/12-days-of-streaming-2026-for-starlight-childrens-foundation"
+    },
+    {
+      "name": "Tempest",
+      "game": "Two Point Museum",
+      "start": "2026-12-02T01:00:00+00:00",
+      "twitch": "https://www.twitch.tv/TempestSenseiCH",
+      "donate": "https://tiltify.com/+thegremlinsquad/12-days-of-gremlins",
+      "sticker": "stickers/tempest.png?v=3dfa33904cda"
     },
     {
       "name": "Sulphuros Samsara",
@@ -148,6 +156,14 @@
       "donate": "https://tiltify.com/@forgemaster-nyrissa/12-days-of-streaming-2026-for-starlight-childrens-foundation"
     },
     {
+      "name": "Tempest",
+      "game": "Two Point Museum",
+      "start": "2026-12-03T01:00:00+00:00",
+      "twitch": "https://www.twitch.tv/TempestSenseiCH",
+      "donate": "https://tiltify.com/+thegremlinsquad/12-days-of-gremlins",
+      "sticker": "stickers/tempest.png?v=3dfa33904cda"
+    },
+    {
       "name": "Sulphuros Samsara",
       "game": "Soul Axiom Rebooted",
       "start": "2026-12-03T01:00:00+00:00",
@@ -207,6 +223,14 @@
       "start": "2026-12-04T00:30:00+00:00",
       "twitch": "https://www.twitch.tv/forgemaster_nyrissa",
       "donate": "https://tiltify.com/@forgemaster-nyrissa/12-days-of-streaming-2026-for-starlight-childrens-foundation"
+    },
+    {
+      "name": "Tempest",
+      "game": "Two Point Museum",
+      "start": "2026-12-04T01:00:00+00:00",
+      "twitch": "https://www.twitch.tv/TempestSenseiCH",
+      "donate": "https://tiltify.com/+thegremlinsquad/12-days-of-gremlins",
+      "sticker": "stickers/tempest.png?v=3dfa33904cda"
     },
     {
       "name": "Sulphuros Samsara",
@@ -292,6 +316,14 @@
       "start": "2026-12-05T00:30:00+00:00",
       "twitch": "https://www.twitch.tv/forgemaster_nyrissa",
       "donate": "https://tiltify.com/@forgemaster-nyrissa/12-days-of-streaming-2026-for-starlight-childrens-foundation"
+    },
+    {
+      "name": "Tempest",
+      "game": "Two Point Museum",
+      "start": "2026-12-05T01:00:00+00:00",
+      "twitch": "https://www.twitch.tv/TempestSenseiCH",
+      "donate": "https://tiltify.com/+thegremlinsquad/12-days-of-gremlins",
+      "sticker": "stickers/tempest.png?v=3dfa33904cda"
     },
     {
       "name": "Sulphuros Samsara",
@@ -463,6 +495,14 @@
       "donate": "https://tiltify.com/@forgemaster-nyrissa/12-days-of-streaming-2026-for-starlight-childrens-foundation"
     },
     {
+      "name": "Tempest",
+      "game": "Two Point Museum",
+      "start": "2026-12-08T01:00:00+00:00",
+      "twitch": "https://www.twitch.tv/TempestSenseiCH",
+      "donate": "https://tiltify.com/+thegremlinsquad/12-days-of-gremlins",
+      "sticker": "stickers/tempest.png?v=3dfa33904cda"
+    },
+    {
       "name": "Sulphuros Samsara",
       "game": "Slay the Spire II",
       "start": "2026-12-08T01:00:00+00:00",
@@ -548,6 +588,14 @@
       "donate": "https://tiltify.com/@forgemaster-nyrissa/12-days-of-streaming-2026-for-starlight-childrens-foundation"
     },
     {
+      "name": "Tempest",
+      "game": "Two Point Museum",
+      "start": "2026-12-09T01:00:00+00:00",
+      "twitch": "https://www.twitch.tv/TempestSenseiCH",
+      "donate": "https://tiltify.com/+thegremlinsquad/12-days-of-gremlins",
+      "sticker": "stickers/tempest.png?v=3dfa33904cda"
+    },
+    {
       "name": "Sulphuros Samsara",
       "game": "PokeRogue",
       "start": "2026-12-09T01:00:00+00:00",
@@ -600,6 +648,14 @@
       "start": "2026-12-10T00:30:00+00:00",
       "twitch": "https://www.twitch.tv/forgemaster_nyrissa",
       "donate": "https://tiltify.com/@forgemaster-nyrissa/12-days-of-streaming-2026-for-starlight-childrens-foundation"
+    },
+    {
+      "name": "Tempest",
+      "game": "Two Point Museum",
+      "start": "2026-12-10T01:00:00+00:00",
+      "twitch": "https://www.twitch.tv/TempestSenseiCH",
+      "donate": "https://tiltify.com/+thegremlinsquad/12-days-of-gremlins",
+      "sticker": "stickers/tempest.png?v=3dfa33904cda"
     },
     {
       "name": "Sulphuros Samsara",
@@ -669,6 +725,14 @@
       "start": "2026-12-11T00:30:00+00:00",
       "twitch": "https://www.twitch.tv/forgemaster_nyrissa",
       "donate": "https://tiltify.com/@forgemaster-nyrissa/12-days-of-streaming-2026-for-starlight-childrens-foundation"
+    },
+    {
+      "name": "Tempest",
+      "game": "Two Point Museum",
+      "start": "2026-12-11T01:00:00+00:00",
+      "twitch": "https://www.twitch.tv/TempestSenseiCH",
+      "donate": "https://tiltify.com/+thegremlinsquad/12-days-of-gremlins",
+      "sticker": "stickers/tempest.png?v=3dfa33904cda"
     },
     {
       "name": "Sulphuros Samsara",
@@ -746,6 +810,14 @@
       "start": "2026-12-12T00:30:00+00:00",
       "twitch": "https://www.twitch.tv/forgemaster_nyrissa",
       "donate": "https://tiltify.com/@forgemaster-nyrissa/12-days-of-streaming-2026-for-starlight-childrens-foundation"
+    },
+    {
+      "name": "Tempest",
+      "game": "Two Point Museum",
+      "start": "2026-12-12T01:00:00+00:00",
+      "twitch": "https://www.twitch.tv/TempestSenseiCH",
+      "donate": "https://tiltify.com/+thegremlinsquad/12-days-of-gremlins",
+      "sticker": "stickers/tempest.png?v=3dfa33904cda"
     },
     {
       "name": "Sulphuros Samsara",
