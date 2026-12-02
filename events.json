@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-02T14:12:13.304643+00:00",
+  "generated": "2026-12-02T23:00:44.583100+00:00",
   "events": [
     {
       "title": "Ai's New Upgrade & Redebut!",
@@ -8,7 +8,7 @@
       "emoji": "📅",
       "start": "2026-12-02T23:00:00+00:00",
       "end": "2026-12-03T01:00:00+00:00",
-      "live": false,
+      "live": true,
       "host": {
         "name": "Ai",
         "twitch": "https://www.twitch.tv/a_i_42",
