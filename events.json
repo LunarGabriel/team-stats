@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-02T08:42:13.452612+00:00",
+  "generated": "2026-12-02T10:12:13.313021+00:00",
   "events": [
     {
       "title": "Ai's New Upgrade & Redebut!",
@@ -32,14 +32,6 @@
     }
   ],
   "charity_streams": [
-    {
-      "name": "Dorka",
-      "game": "Art",
-      "start": "2026-12-01T22:00:00+00:00",
-      "twitch": "https://www.twitch.tv/asesinatheorca",
-      "donate": "https://tiltify.com/@asesina-the-dorka/12-days-of-dorkas",
-      "sticker": "stickers/dorka.png?v=c8e895e71344"
-    },
     {
       "name": "Fretty",
       "game": "American Truck Simulator",
