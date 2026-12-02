@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-01T17:45:28.549291+00:00",
+  "generated": "2026-12-02T02:32:37.588496+00:00",
   "events": [
     {
       "title": "Ai's New Upgrade & Redebut!",
@@ -100,14 +100,6 @@
       "twitch": "https://www.twitch.tv/grave_phase",
       "donate": "https://tiltify.com/@grave-phase/12-days-of-grave",
       "sticker": "stickers/grave.png?v=f42506573bd0"
-    },
-    {
-      "name": "Lunar",
-      "game": "The Sinking City",
-      "start": "2026-12-02T02:30:00+00:00",
-      "twitch": "https://www.twitch.tv/lunargabriel",
-      "donate": "https://tiltify.com/+thegremlinsquad/12-days-of-gremlins",
-      "sticker": "stickers/lunar.png?v=c26db41e5af8"
     },
     {
       "name": "Dorka",
