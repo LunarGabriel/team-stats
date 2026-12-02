@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-02T02:32:37.588496+00:00",
+  "generated": "2026-12-02T08:42:13.452612+00:00",
   "events": [
     {
       "title": "Ai's New Upgrade & Redebut!",
@@ -32,13 +32,6 @@
     }
   ],
   "charity_streams": [
-    {
-      "name": "Coder",
-      "game": "Hollow Knight",
-      "start": "2026-12-01T20:30:00+00:00",
-      "twitch": "https://www.twitch.tv/codersv3",
-      "donate": "https://tiltify.com/@codersv3/12-days-of-gremlins-codersv3s-campaign"
-    },
     {
       "name": "Dorka",
       "game": "Art",
