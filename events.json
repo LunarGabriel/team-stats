@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-03T00:24:07.296140+00:00",
+  "generated": "2026-12-03T00:25:18.530007+00:00",
   "events": [
     {
       "title": "Ai's New Upgrade & Redebut!",
@@ -830,6 +830,13 @@
       "twitch": "https://www.twitch.tv/tedturtle21",
       "donate": "https://tiltify.com/@tedturtle21/fundraiser-for-12-days-of-streaming-2026",
       "sticker": "stickers/ted.png?v=b8d39346f970"
+    },
+    {
+      "name": "EmpressHedley",
+      "game": "among us",
+      "start": "2026-12-12T23:00:00+00:00",
+      "twitch": "https://www.twitch.tv/empresshedley",
+      "donate": "https://tiltify.com/@EmpressHedley"
     },
     {
       "name": "Sulphuros Samsara",
