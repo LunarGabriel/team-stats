@@ -1,20 +1,6 @@
 {
-  "generated": "2026-12-03T00:25:18.530007+00:00",
+  "generated": "2026-12-03T01:00:47.660312+00:00",
   "events": [
-    {
-      "title": "Ai's New Upgrade & Redebut!",
-      "type": "custom_event",
-      "type_label": "Event",
-      "emoji": "📅",
-      "start": "2026-12-02T23:00:00+00:00",
-      "end": "2026-12-03T01:00:00+00:00",
-      "live": true,
-      "host": {
-        "name": "Ai",
-        "twitch": "https://www.twitch.tv/a_i_42",
-        "sticker": "stickers/ai.png?v=8f8be78b9fd9"
-      }
-    },
     {
       "title": "🎲 Community Night – Sledding Game (Hosted by Lunar)",
       "type": "community_night",
