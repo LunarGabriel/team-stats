@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-03T11:12:13.593936+00:00",
+  "generated": "2026-12-03T12:12:13.382872+00:00",
   "events": [
     {
       "title": "🎲 Community Night – Sledding Game (Hosted by Lunar)",
@@ -18,22 +18,6 @@
     }
   ],
   "charity_streams": [
-    {
-      "name": "Fretty",
-      "game": "American Truck Simulator",
-      "start": "2026-12-03T00:00:00+00:00",
-      "twitch": "https://www.twitch.tv/frettyvt",
-      "donate": "https://tiltify.com/+thegremlinsquad/12-days-of-gremlins",
-      "sticker": "stickers/fretty.png?v=133bb75a10a1"
-    },
-    {
-      "name": "Ted",
-      "game": "Apple Crumble",
-      "start": "2026-12-03T00:00:00+00:00",
-      "twitch": "https://www.twitch.tv/tedturtle21",
-      "donate": "https://tiltify.com/@tedturtle21/fundraiser-for-12-days-of-streaming-2026",
-      "sticker": "stickers/ted.png?v=b8d39346f970"
-    },
     {
       "name": "forgemaster_nyrissa",
       "game": "Spirit of the North",
