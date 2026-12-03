@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-03T00:22:40.949160+00:00",
+  "generated": "2026-12-03T00:24:07.296140+00:00",
   "events": [
     {
       "title": "Ai's New Upgrade & Redebut!",
@@ -564,6 +564,13 @@
       "sticker": "stickers/lunar.png?v=c26db41e5af8"
     },
     {
+      "name": "EmpressHedley",
+      "game": "It takes two",
+      "start": "2026-12-09T17:00:00+00:00",
+      "twitch": "https://www.twitch.tv/empresshedley",
+      "donate": "https://tiltify.com/@EmpressHedley"
+    },
+    {
       "name": "Fretty",
       "game": "American Truck Simulator",
       "start": "2026-12-10T00:00:00+00:00",
@@ -615,6 +622,13 @@
       "start": "2026-12-10T19:00:00+00:00",
       "twitch": "https://www.twitch.tv/codersv3",
       "donate": "https://tiltify.com/@codersv3/12-days-of-gremlins-codersv3s-campaign"
+    },
+    {
+      "name": "EmpressHedley",
+      "game": "REPO",
+      "start": "2026-12-10T23:00:00+00:00",
+      "twitch": "https://www.twitch.tv/empresshedley",
+      "donate": "https://tiltify.com/@EmpressHedley"
     },
     {
       "name": "Fretty",
@@ -708,6 +722,13 @@
       "twitch": "https://www.twitch.tv/rayedemon",
       "donate": "https://tiltify.com/@rayedemon/12-days-of-gremlins",
       "sticker": "stickers/raye.png?v=92eea957c092"
+    },
+    {
+      "name": "EmpressHedley",
+      "game": "meccha chameleon",
+      "start": "2026-12-11T23:00:00+00:00",
+      "twitch": "https://www.twitch.tv/empresshedley",
+      "donate": "https://tiltify.com/@EmpressHedley"
     },
     {
       "name": "Fretty",
