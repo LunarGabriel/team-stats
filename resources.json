@@ -1,6 +1,19 @@
 {
-  "updated": "2026-11-28T19:22:01.859081+00:00",
+  "updated": "2026-12-03T22:24:56.215956+00:00",
   "resources": [
+    {
+      "name": "Free Christmas Overlay Package",
+      "creator": "",
+      "url": "https://sugarstreamfly.gumroad.com/l/holiday-fullpack?wanted=true",
+      "image": "https://raw.githubusercontent.com/LunarGabriel/team-stats/main/resource_images/1578173584113668106.png?v=1796336313",
+      "image_alt": "",
+      "tags": [
+        "Overlays/Backgrounds"
+      ],
+      "price": "Free",
+      "shop": "Gumroad",
+      "posted": "2026-12-03T22:18:23.500000+00:00"
+    },
     {
       "name": "Free Schedule Template",
       "creator": "",
