@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-03T12:42:13.357817+00:00",
+  "generated": "2026-12-03T13:12:13.286015+00:00",
   "events": [
     {
       "title": "🎲 Community Night – Sledding Game (Hosted by Lunar)",
@@ -18,21 +18,6 @@
     }
   ],
   "charity_streams": [
-    {
-      "name": "Tempest",
-      "game": "Escape The Backrooms w/Tater",
-      "start": "2026-12-03T01:00:00+00:00",
-      "twitch": "https://www.twitch.tv/TempestSenseiCH",
-      "donate": "https://tiltify.com/+thegremlinsquad/12-days-of-gremlins",
-      "sticker": "stickers/tempest.png?v=3dfa33904cda"
-    },
-    {
-      "name": "Sulphuros Samsara",
-      "game": "Soul Axiom Rebooted",
-      "start": "2026-12-03T01:00:00+00:00",
-      "twitch": "https://www.twitch.tv/sulphuros_samsara",
-      "donate": "https://tiltify.com/@sulphuros/sulphuros-samsaras-12-days-of-streaming"
-    },
     {
       "name": "Grave",
       "game": ".HACK//G.U. Last Recode",
