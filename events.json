@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-02T23:00:44.583100+00:00",
+  "generated": "2026-12-03T00:22:40.949160+00:00",
   "events": [
     {
       "title": "Ai's New Upgrade & Redebut!",
@@ -395,6 +395,13 @@
       "donate": "https://tiltify.com/@codersv3/12-days-of-gremlins-codersv3s-campaign"
     },
     {
+      "name": "EmpressHedley",
+      "game": "Art and Yap",
+      "start": "2026-12-07T23:00:00+00:00",
+      "twitch": "https://www.twitch.tv/empresshedley",
+      "donate": "https://tiltify.com/@EmpressHedley"
+    },
+    {
       "name": "Fretty",
       "game": "American Truck Simulator",
       "start": "2026-12-08T00:00:00+00:00",
@@ -463,6 +470,13 @@
       "twitch": "https://www.twitch.tv/rayedemon",
       "donate": "https://tiltify.com/@rayedemon/12-days-of-gremlins",
       "sticker": "stickers/raye.png?v=92eea957c092"
+    },
+    {
+      "name": "EmpressHedley",
+      "game": "Halo",
+      "start": "2026-12-08T20:00:00+00:00",
+      "twitch": "https://www.twitch.tv/empresshedley",
+      "donate": "https://tiltify.com/@EmpressHedley"
     },
     {
       "name": "Dorka",
