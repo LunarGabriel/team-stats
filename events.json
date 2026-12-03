@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-03T15:12:13.385300+00:00",
+  "generated": "2026-12-03T22:40:03.557445+00:00",
   "events": [
     {
       "title": "🎲 Community Night – Sledding Game (Hosted by Lunar)",
@@ -40,6 +40,14 @@
       "twitch": "https://www.twitch.tv/asesinatheorca",
       "donate": "https://tiltify.com/@asesina-the-dorka/12-days-of-dorkas",
       "sticker": "stickers/dorka.png?v=c8e895e71344"
+    },
+    {
+      "name": "Ami",
+      "game": "Minecraft",
+      "start": "2026-12-03T23:00:00+00:00",
+      "twitch": "https://www.twitch.tv/luckyamulet",
+      "donate": "https://tiltify.com/@luckyamulet/fundraiser-for-12-days-of-streaming-2026",
+      "sticker": "stickers/ami.png?v=03741bde9474"
     },
     {
       "name": "Ted",
