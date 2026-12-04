@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-04T05:32:18.597821+00:00",
+  "generated": "2026-12-04T06:39:47.349359+00:00",
   "events": [
     {
       "title": "🎲 Community Night – Sledding Game (Hosted by Lunar)",
@@ -249,6 +249,14 @@
       "twitch": "https://www.twitch.tv/lunargabriel",
       "donate": "https://tiltify.com/+thegremlinsquad/12-days-of-gremlins",
       "sticker": "stickers/lunar.png?v=c26db41e5af8"
+    },
+    {
+      "name": "Mitchie",
+      "game": "Prehistoric Kingdom",
+      "start": "2026-12-06T03:00:00+00:00",
+      "twitch": "https://www.twitch.tv/mitchiehano",
+      "donate": "https://tiltify.com/@mitchiehano/mitchiehano12daysofgremlins",
+      "sticker": "stickers/mitchie.png?v=93dc7806b7cd"
     },
     {
       "name": "Spidey",
