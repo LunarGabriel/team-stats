@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-05T12:42:13.452624+00:00",
+  "generated": "2026-12-05T13:12:13.346868+00:00",
   "events": [
     {
       "title": "🎲 Community Night – Sledding Game (Hosted by Lunar)",
@@ -18,21 +18,6 @@
     }
   ],
   "charity_streams": [
-    {
-      "name": "Tempest",
-      "game": "Two Point Museum",
-      "start": "2026-12-05T01:00:00+00:00",
-      "twitch": "https://www.twitch.tv/TempestSenseiCH",
-      "donate": "https://tiltify.com/+thegremlinsquad/12-days-of-gremlins",
-      "sticker": "stickers/tempest.png?v=3dfa33904cda"
-    },
-    {
-      "name": "Sulphuros Samsara",
-      "game": "Inscryption - Kaycee's Mod",
-      "start": "2026-12-05T01:00:00+00:00",
-      "twitch": "https://www.twitch.tv/sulphuros_samsara",
-      "donate": "https://tiltify.com/@sulphuros/sulphuros-samsaras-12-days-of-streaming"
-    },
     {
       "name": "Lunar",
       "game": "Dreadmoor",
