@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-05T12:12:13.554509+00:00",
+  "generated": "2026-12-05T12:42:13.452624+00:00",
   "events": [
     {
       "title": "🎲 Community Night – Sledding Game (Hosted by Lunar)",
@@ -18,13 +18,6 @@
     }
   ],
   "charity_streams": [
-    {
-      "name": "forgemaster_nyrissa",
-      "game": "Spirit of the North 2",
-      "start": "2026-12-05T00:30:00+00:00",
-      "twitch": "https://www.twitch.tv/forgemaster_nyrissa",
-      "donate": "https://tiltify.com/@forgemaster-nyrissa/12-days-of-streaming-2026-for-starlight-childrens-foundation"
-    },
     {
       "name": "Tempest",
       "game": "Two Point Museum",
