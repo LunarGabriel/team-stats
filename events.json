@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-05T15:12:13.619313+00:00",
+  "generated": "2026-12-05T15:13:14.478182+00:00",
   "events": [
     {
       "title": "🎲 Community Night – Sledding Game (Hosted by Lunar)",
@@ -19,13 +19,6 @@
   ],
   "charity_streams": [
     {
-      "name": "Coder",
-      "game": "Echoes of Wisdom!",
-      "start": "2026-12-05T17:00:00+00:00",
-      "twitch": "https://www.twitch.tv/codersv3",
-      "donate": "https://tiltify.com/@codersv3/12-days-of-gremlins-codersv3s-campaign"
-    },
-    {
       "name": "Dorka",
       "game": "Art and Demos",
       "start": "2026-12-05T19:00:00+00:00",
@@ -40,6 +33,13 @@
       "twitch": "https://www.twitch.tv/rayedemon",
       "donate": "https://tiltify.com/@rayedemon/12-days-of-gremlins",
       "sticker": "stickers/raye.png?v=92eea957c092"
+    },
+    {
+      "name": "Coder",
+      "game": "The Legend of Zelda: Echoes of Wisdom!",
+      "start": "2026-12-05T21:00:00+00:00",
+      "twitch": "https://www.twitch.tv/codersv3",
+      "donate": "https://tiltify.com/@codersv3/12-days-of-gremlins-codersv3s-campaign"
     },
     {
       "name": "Sulphuros Samsara",
