@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-05T13:12:13.346868+00:00",
+  "generated": "2026-12-05T14:42:13.603711+00:00",
   "events": [
     {
       "title": "🎲 Community Night – Sledding Game (Hosted by Lunar)",
@@ -18,14 +18,6 @@
     }
   ],
   "charity_streams": [
-    {
-      "name": "Lunar",
-      "game": "Dreadmoor",
-      "start": "2026-12-05T02:30:00+00:00",
-      "twitch": "https://www.twitch.tv/lunargabriel",
-      "donate": "https://tiltify.com/+thegremlinsquad/12-days-of-gremlins",
-      "sticker": "stickers/lunar.png?v=c26db41e5af8"
-    },
     {
       "name": "Mitchie",
       "game": "Art",
