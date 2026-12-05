@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-05T11:12:13.533869+00:00",
+  "generated": "2026-12-05T11:27:13.061331+00:00",
   "events": [
     {
       "title": "🎲 Community Night – Sledding Game (Hosted by Lunar)",
@@ -18,14 +18,6 @@
     }
   ],
   "charity_streams": [
-    {
-      "name": "Ami",
-      "game": "Trees Hate Me",
-      "start": "2026-12-04T23:15:00+00:00",
-      "twitch": "https://www.twitch.tv/luckyamulet",
-      "donate": "https://tiltify.com/@luckyamulet/fundraiser-for-12-days-of-streaming-2026",
-      "sticker": "stickers/ami.png?v=03741bde9474"
-    },
     {
       "name": "Fretty",
       "game": "American Truck Simulator",
