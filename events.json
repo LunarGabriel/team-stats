@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-05T14:42:13.603711+00:00",
+  "generated": "2026-12-05T15:12:13.619313+00:00",
   "events": [
     {
       "title": "🎲 Community Night – Sledding Game (Hosted by Lunar)",
@@ -18,22 +18,6 @@
     }
   ],
   "charity_streams": [
-    {
-      "name": "Mitchie",
-      "game": "Art",
-      "start": "2026-12-05T03:00:00+00:00",
-      "twitch": "https://www.twitch.tv/mitchiehano",
-      "donate": "https://tiltify.com/@mitchiehano/mitchiehano12daysofgremlins",
-      "sticker": "stickers/mitchie.png?v=93dc7806b7cd"
-    },
-    {
-      "name": "Raye",
-      "game": "Good Pizza Great Pizza",
-      "start": "2026-12-05T03:00:00+00:00",
-      "twitch": "https://www.twitch.tv/rayedemon",
-      "donate": "https://tiltify.com/@rayedemon/12-days-of-gremlins",
-      "sticker": "stickers/raye.png?v=92eea957c092"
-    },
     {
       "name": "Coder",
       "game": "Echoes of Wisdom!",
