@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-05T09:12:13.365413+00:00",
+  "generated": "2026-12-05T11:12:13.533869+00:00",
   "events": [
     {
       "title": "🎲 Community Night – Sledding Game (Hosted by Lunar)",
@@ -18,13 +18,6 @@
     }
   ],
   "charity_streams": [
-    {
-      "name": "Coder",
-      "game": "Fortnite",
-      "start": "2026-12-04T23:00:00+00:00",
-      "twitch": "https://www.twitch.tv/codersv3",
-      "donate": "https://tiltify.com/@codersv3/12-days-of-gremlins-codersv3s-campaign"
-    },
     {
       "name": "Ami",
       "game": "Trees Hate Me",
