@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-05T11:27:13.061331+00:00",
+  "generated": "2026-12-05T12:12:13.554509+00:00",
   "events": [
     {
       "title": "🎲 Community Night – Sledding Game (Hosted by Lunar)",
@@ -18,38 +18,6 @@
     }
   ],
   "charity_streams": [
-    {
-      "name": "Fretty",
-      "game": "American Truck Simulator",
-      "start": "2026-12-05T00:00:00+00:00",
-      "twitch": "https://www.twitch.tv/frettyvt",
-      "donate": "https://tiltify.com/+thegremlinsquad/12-days-of-gremlins",
-      "sticker": "stickers/fretty.png?v=133bb75a10a1"
-    },
-    {
-      "name": "Grave",
-      "game": "DragonBall Xenoverse 2",
-      "start": "2026-12-05T00:00:00+00:00",
-      "twitch": "https://www.twitch.tv/grave_phase",
-      "donate": "https://tiltify.com/@grave-phase/12-days-of-grave",
-      "sticker": "stickers/grave.png?v=f42506573bd0"
-    },
-    {
-      "name": "Ai",
-      "game": "Dragon Ball Z Xenoverse 2",
-      "start": "2026-12-05T00:00:00+00:00",
-      "twitch": "https://www.twitch.tv/a_i_42",
-      "donate": "https://tiltify.com/@a-i-42/fundraiser-for-12-days-of-streaming-2026",
-      "sticker": "stickers/ai.png?v=8f8be78b9fd9"
-    },
-    {
-      "name": "Ted",
-      "game": "Dead by Daylight",
-      "start": "2026-12-05T00:00:00+00:00",
-      "twitch": "https://www.twitch.tv/tedturtle21",
-      "donate": "https://tiltify.com/@tedturtle21/fundraiser-for-12-days-of-streaming-2026",
-      "sticker": "stickers/ted.png?v=b8d39346f970"
-    },
     {
       "name": "forgemaster_nyrissa",
       "game": "Spirit of the North 2",
