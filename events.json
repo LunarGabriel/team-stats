@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-06T09:12:13.281630+00:00",
+  "generated": "2026-12-06T13:12:13.433466+00:00",
   "events": [
     {
       "title": "🎲 Community Night – Sledding Game (Hosted by Lunar)",
@@ -18,13 +18,6 @@
     }
   ],
   "charity_streams": [
-    {
-      "name": "Sulphuros Samsara",
-      "game": "PokeRogue",
-      "start": "2026-12-06T01:00:00+00:00",
-      "twitch": "https://www.twitch.tv/sulphuros_samsara",
-      "donate": "https://tiltify.com/@sulphuros/sulphuros-samsaras-12-days-of-streaming"
-    },
     {
       "name": "Grave",
       "game": "Sonic '06",
