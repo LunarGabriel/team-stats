@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-06T15:42:13.406247+00:00",
+  "generated": "2026-12-06T17:12:13.432253+00:00",
   "events": [
     {
       "title": "🎲 Community Night – Sledding Game (Hosted by Lunar)",
@@ -33,22 +33,6 @@
     }
   ],
   "charity_streams": [
-    {
-      "name": "Spidey",
-      "game": "Invoykr",
-      "start": "2026-12-06T05:00:00+00:00",
-      "twitch": "https://www.twitch.tv/blkspidey",
-      "donate": "https://tiltify.com/@blkspidey/fundraiser-for-12-days-of-streaming-2026",
-      "sticker": "stickers/spidey.png?v=2fe5f9e39886"
-    },
-    {
-      "name": "Ai",
-      "game": "Invokyr",
-      "start": "2026-12-06T05:00:00+00:00",
-      "twitch": "https://www.twitch.tv/a_i_42",
-      "donate": "https://tiltify.com/@a-i-42/fundraiser-for-12-days-of-streaming-2026",
-      "sticker": "stickers/ai.png?v=8f8be78b9fd9"
-    },
     {
       "name": "Dorka",
       "game": "TattleTail",
