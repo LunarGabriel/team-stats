@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-07T19:19:47.493218+00:00",
+  "generated": "2026-12-07T19:20:29.256456+00:00",
   "events": [
     {
       "title": "🎲 Community Night – Project Zomboid (Hosted by Lunar)",
@@ -386,6 +386,14 @@
       "twitch": "https://www.twitch.tv/mitchiehano",
       "donate": "https://tiltify.com/@mitchiehano/mitchiehano12daysofgremlins",
       "sticker": "stickers/mitchie.png?v=93dc7806b7cd"
+    },
+    {
+      "name": "Dragonfly",
+      "game": "Music",
+      "start": "2026-12-11T15:00:00+00:00",
+      "twitch": "https://www.twitch.tv/ijdragonfly",
+      "donate": "https://tiltify.com/+thegremlinsquad/12-days-of-gremlins",
+      "sticker": "stickers/dragonfly.png?v=8e71474e4b99"
     },
     {
       "name": "Dorka",
