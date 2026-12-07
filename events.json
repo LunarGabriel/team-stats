@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-07T19:20:29.256456+00:00",
+  "generated": "2026-12-07T20:46:22.061969+00:00",
   "events": [
     {
       "title": "🎲 Community Night – Project Zomboid (Hosted by Lunar)",
@@ -20,8 +20,8 @@
   "charity_streams": [
     {
       "name": "Coder",
-      "game": "RainCode+",
-      "start": "2026-12-07T22:00:00+00:00",
+      "game": "Sifu",
+      "start": "2026-12-07T21:00:00+00:00",
       "twitch": "https://www.twitch.tv/codersv3",
       "donate": "https://tiltify.com/@codersv3/12-days-of-gremlins-codersv3s-campaign"
     },
