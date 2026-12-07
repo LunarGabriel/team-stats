@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-07T20:46:22.061969+00:00",
+  "generated": "2026-12-07T22:51:28.957637+00:00",
   "events": [
     {
       "title": "🎲 Community Night – Project Zomboid (Hosted by Lunar)",
@@ -31,6 +31,14 @@
       "start": "2026-12-07T23:00:00+00:00",
       "twitch": "https://www.twitch.tv/empresshedley",
       "donate": "https://tiltify.com/@EmpressHedley"
+    },
+    {
+      "name": "Ami",
+      "game": "Persona 3 Reload",
+      "start": "2026-12-07T23:30:00+00:00",
+      "twitch": "https://www.twitch.tv/luckyamulet",
+      "donate": "https://tiltify.com/@luckyamulet/fundraiser-for-12-days-of-streaming-2026",
+      "sticker": "stickers/ami.png?v=03741bde9474"
     },
     {
       "name": "Fretty",
