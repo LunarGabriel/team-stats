@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-07T19:17:56.415780+00:00",
+  "generated": "2026-12-07T19:19:47.493218+00:00",
   "events": [
     {
       "title": "🎲 Community Night – Project Zomboid (Hosted by Lunar)",
@@ -532,6 +532,14 @@
       "start": "2026-12-12T23:00:00+00:00",
       "twitch": "https://www.twitch.tv/empresshedley",
       "donate": "https://tiltify.com/@EmpressHedley"
+    },
+    {
+      "name": "Dragonfly",
+      "game": "Silksong",
+      "start": "2026-12-13T00:00:00+00:00",
+      "twitch": "https://www.twitch.tv/ijdragonfly",
+      "donate": "https://tiltify.com/+thegremlinsquad/12-days-of-gremlins",
+      "sticker": "stickers/dragonfly.png?v=8e71474e4b99"
     },
     {
       "name": "Sulphuros Samsara",
