@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-07T19:16:50.834900+00:00",
+  "generated": "2026-12-07T19:17:56.415780+00:00",
   "events": [
     {
       "title": "🎲 Community Night – Project Zomboid (Hosted by Lunar)",
@@ -234,6 +234,14 @@
       "sticker": "stickers/fretty.png?v=133bb75a10a1"
     },
     {
+      "name": "Dragonfly",
+      "game": "Röki",
+      "start": "2026-12-10T00:00:00+00:00",
+      "twitch": "https://www.twitch.tv/ijdragonfly",
+      "donate": "https://tiltify.com/+thegremlinsquad/12-days-of-gremlins",
+      "sticker": "stickers/dragonfly.png?v=8e71474e4b99"
+    },
+    {
       "name": "Ted",
       "game": "Winter Whiskers",
       "start": "2026-12-10T00:00:00+00:00",
@@ -316,6 +324,14 @@
       "twitch": "https://www.twitch.tv/blkspidey",
       "donate": "https://tiltify.com/@blkspidey/fundraiser-for-12-days-of-streaming-2026",
       "sticker": "stickers/spidey.png?v=2fe5f9e39886"
+    },
+    {
+      "name": "Dragonfly",
+      "game": "Silksong",
+      "start": "2026-12-11T00:00:00+00:00",
+      "twitch": "https://www.twitch.tv/ijdragonfly",
+      "donate": "https://tiltify.com/+thegremlinsquad/12-days-of-gremlins",
+      "sticker": "stickers/dragonfly.png?v=8e71474e4b99"
     },
     {
       "name": "Ted",
