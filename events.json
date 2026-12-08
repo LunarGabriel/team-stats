@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-08T05:32:49.806001+00:00",
+  "generated": "2026-12-08T09:12:13.618943+00:00",
   "events": [
     {
       "title": "🎲 Community Night – Project Zomboid (Hosted by Lunar)",
@@ -32,13 +32,6 @@
     }
   ],
   "charity_streams": [
-    {
-      "name": "Coder",
-      "game": "Sifu",
-      "start": "2026-12-07T21:00:00+00:00",
-      "twitch": "https://www.twitch.tv/codersv3",
-      "donate": "https://tiltify.com/@codersv3/12-days-of-gremlins-codersv3s-campaign"
-    },
     {
       "name": "EmpressHedley",
       "game": "Art and Yap",
