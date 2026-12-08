@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-08T11:12:13.316385+00:00",
+  "generated": "2026-12-08T12:12:13.457780+00:00",
   "events": [
     {
       "title": "Magic the Gathering: Commander Night",
@@ -17,30 +17,6 @@
     }
   ],
   "charity_streams": [
-    {
-      "name": "Fretty",
-      "game": "American Truck Simulator",
-      "start": "2026-12-08T00:00:00+00:00",
-      "twitch": "https://www.twitch.tv/frettyvt",
-      "donate": "https://tiltify.com/+thegremlinsquad/12-days-of-gremlins",
-      "sticker": "stickers/fretty.png?v=133bb75a10a1"
-    },
-    {
-      "name": "Ted",
-      "game": "No Man's Sky",
-      "start": "2026-12-08T00:00:00+00:00",
-      "twitch": "https://www.twitch.tv/tedturtle21",
-      "donate": "https://tiltify.com/@tedturtle21/fundraiser-for-12-days-of-streaming-2026",
-      "sticker": "stickers/ted.png?v=b8d39346f970"
-    },
-    {
-      "name": "Ami",
-      "game": "Persona 3 Reload",
-      "start": "2026-12-08T00:00:00+00:00",
-      "twitch": "https://www.twitch.tv/luckyamulet",
-      "donate": "https://tiltify.com/@luckyamulet/fundraiser-for-12-days-of-streaming-2026",
-      "sticker": "stickers/ami.png?v=03741bde9474"
-    },
     {
       "name": "forgemaster_nyrissa",
       "game": "The Pale Beyond",
