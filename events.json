@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-08T14:12:13.360482+00:00",
+  "generated": "2026-12-08T19:47:22.783667+00:00",
   "events": [
     {
       "title": "Magic the Gathering: Commander Night",
@@ -41,13 +41,6 @@
       "sticker": "stickers/dorka.png?v=c8e895e71344"
     },
     {
-      "name": "Coder",
-      "game": "Marvel Rivals!",
-      "start": "2026-12-08T23:00:00+00:00",
-      "twitch": "https://www.twitch.tv/codersv3",
-      "donate": "https://tiltify.com/@codersv3/12-days-of-gremlins-codersv3s-campaign"
-    },
-    {
       "name": "Fretty",
       "game": "American Truck Simulator",
       "start": "2026-12-09T00:00:00+00:00",
@@ -70,6 +63,13 @@
       "twitch": "https://www.twitch.tv/tedturtle21",
       "donate": "https://tiltify.com/@tedturtle21/fundraiser-for-12-days-of-streaming-2026",
       "sticker": "stickers/ted.png?v=b8d39346f970"
+    },
+    {
+      "name": "Coder",
+      "game": "PEAK",
+      "start": "2026-12-09T00:00:00+00:00",
+      "twitch": "https://www.twitch.tv/codersv3",
+      "donate": "https://tiltify.com/@codersv3/12-days-of-gremlins-codersv3s-campaign"
     },
     {
       "name": "forgemaster_nyrissa",
@@ -309,13 +309,6 @@
       "twitch": "https://www.twitch.tv/asesinatheorca",
       "donate": "https://tiltify.com/@asesina-the-dorka/12-days-of-dorkas",
       "sticker": "stickers/dorka.png?v=c8e895e71344"
-    },
-    {
-      "name": "Coder",
-      "game": "The Legend of Zelda:Echoes of Wisdom!",
-      "start": "2026-12-11T22:00:00+00:00",
-      "twitch": "https://www.twitch.tv/codersv3",
-      "donate": "https://tiltify.com/@codersv3/12-days-of-gremlins-codersv3s-campaign"
     },
     {
       "name": "Raye",
