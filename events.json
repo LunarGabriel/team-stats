@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-08T10:05:11.532730+00:00",
+  "generated": "2026-12-08T11:12:13.316385+00:00",
   "events": [
     {
       "title": "Magic the Gathering: Commander Night",
@@ -17,13 +17,6 @@
     }
   ],
   "charity_streams": [
-    {
-      "name": "EmpressHedley",
-      "game": "Art and Yap",
-      "start": "2026-12-07T23:00:00+00:00",
-      "twitch": "https://www.twitch.tv/empresshedley",
-      "donate": "https://tiltify.com/@EmpressHedley"
-    },
     {
       "name": "Fretty",
       "game": "American Truck Simulator",
