@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07T00:12:03.232587+00:00",
+  "updated": "2026-12-08T00:12:03.202209+00:00",
   "events": [
     {
       "start": "2026-12-09T00:00:00Z",
@@ -243,6 +243,13 @@
       "start": "2027-02-05T00:00:00Z",
       "game": "Milki Delivery",
       "title": "Making Friends and Milking Cows!",
+      "kind": "solo",
+      "stickers": []
+    },
+    {
+      "start": "2027-02-06T00:00:00Z",
+      "game": "Broke Wizards",
+      "title": "The Gremlin Squad is Trying to Make Rent With Maaaaagic!",
       "kind": "solo",
       "stickers": []
     }
