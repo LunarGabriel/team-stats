@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-09T12:12:13.258252+00:00",
+  "generated": "2026-12-09T12:27:13.290617+00:00",
   "events": [
     {
       "title": "Magic the Gathering: Commander Night",
@@ -17,14 +17,6 @@
     }
   ],
   "charity_streams": [
-    {
-      "name": "Ami",
-      "game": "PEAK",
-      "start": "2026-12-09T00:15:00+00:00",
-      "twitch": "https://www.twitch.tv/luckyamulet",
-      "donate": "https://tiltify.com/@luckyamulet/fundraiser-for-12-days-of-streaming-2026",
-      "sticker": "stickers/ami.png?v=03741bde9474"
-    },
     {
       "name": "forgemaster_nyrissa",
       "game": "Penguin Helper",
