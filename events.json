@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-09T08:12:13.346458+00:00",
+  "generated": "2026-12-09T10:12:13.501313+00:00",
   "events": [
     {
       "title": "Magic the Gathering: Commander Night",
@@ -17,14 +17,6 @@
     }
   ],
   "charity_streams": [
-    {
-      "name": "Dorka",
-      "game": "Baking Viewers as Cookies",
-      "start": "2026-12-08T22:00:00+00:00",
-      "twitch": "https://www.twitch.tv/asesinatheorca",
-      "donate": "https://tiltify.com/@asesina-the-dorka/12-days-of-dorkas",
-      "sticker": "stickers/dorka.png?v=c8e895e71344"
-    },
     {
       "name": "Fretty",
       "game": "American Truck Simulator",
