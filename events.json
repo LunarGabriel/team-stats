@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-09T03:12:13.356592+00:00",
+  "generated": "2026-12-09T08:12:13.346458+00:00",
   "events": [
     {
       "title": "Magic the Gathering: Commander Night",
@@ -17,13 +17,6 @@
     }
   ],
   "charity_streams": [
-    {
-      "name": "EmpressHedley",
-      "game": "Halo",
-      "start": "2026-12-08T20:00:00+00:00",
-      "twitch": "https://www.twitch.tv/empresshedley",
-      "donate": "https://tiltify.com/@EmpressHedley"
-    },
     {
       "name": "Dorka",
       "game": "Baking Viewers as Cookies",
