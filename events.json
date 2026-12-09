@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-09T14:12:13.252881+00:00",
+  "generated": "2026-12-09T14:42:13.343971+00:00",
   "events": [
     {
       "title": "Magic the Gathering: Commander Night",
@@ -17,14 +17,6 @@
     }
   ],
   "charity_streams": [
-    {
-      "name": "Lunar",
-      "game": "The Sinking City",
-      "start": "2026-12-09T02:30:00+00:00",
-      "twitch": "https://www.twitch.tv/lunargabriel",
-      "donate": "https://tiltify.com/+thegremlinsquad/12-days-of-gremlins",
-      "sticker": "stickers/lunar.png?v=c26db41e5af8"
-    },
     {
       "name": "EmpressHedley",
       "game": "It takes two",
