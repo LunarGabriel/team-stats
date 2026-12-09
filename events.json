@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-09T02:51:57.860172+00:00",
+  "generated": "2026-12-09T03:12:13.356592+00:00",
   "events": [
     {
       "title": "Magic the Gathering: Commander Night",
@@ -17,14 +17,6 @@
     }
   ],
   "charity_streams": [
-    {
-      "name": "Dragonfly",
-      "game": "Röki",
-      "start": "2026-12-08T15:00:00+00:00",
-      "twitch": "https://www.twitch.tv/ijdragonfly",
-      "donate": "https://tiltify.com/+thegremlinsquad/12-days-of-gremlins",
-      "sticker": "stickers/dragonfly.png?v=8e71474e4b99"
-    },
     {
       "name": "EmpressHedley",
       "game": "Halo",
