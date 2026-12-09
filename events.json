@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-09T13:12:13.266018+00:00",
+  "generated": "2026-12-09T14:12:13.252881+00:00",
   "events": [
     {
       "title": "Magic the Gathering: Commander Night",
@@ -17,14 +17,6 @@
     }
   ],
   "charity_streams": [
-    {
-      "name": "Raye",
-      "game": "Funnel Runners",
-      "start": "2026-12-09T02:00:00+00:00",
-      "twitch": "https://www.twitch.tv/rayedemon",
-      "donate": "https://tiltify.com/@rayedemon/12-days-of-gremlins",
-      "sticker": "stickers/raye.png?v=92eea957c092"
-    },
     {
       "name": "Lunar",
       "game": "The Sinking City",
