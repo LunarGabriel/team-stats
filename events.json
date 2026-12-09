@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-09T00:04:03.880767+00:00",
+  "generated": "2026-12-09T01:38:30.140105+00:00",
   "events": [
     {
       "title": "Magic the Gathering: Commander Night",
@@ -110,14 +110,6 @@
       "sticker": "stickers/alk.png?v=fb3bb329e987"
     },
     {
-      "name": "Mitchie",
-      "game": "Fallout",
-      "start": "2026-12-09T02:00:00+00:00",
-      "twitch": "https://www.twitch.tv/mitchiehano",
-      "donate": "https://tiltify.com/@mitchiehano/mitchiehano12daysofgremlins",
-      "sticker": "stickers/mitchie.png?v=93dc7806b7cd"
-    },
-    {
       "name": "Raye",
       "game": "Funnel Runners",
       "start": "2026-12-09T02:00:00+00:00",
@@ -132,6 +124,14 @@
       "twitch": "https://www.twitch.tv/lunargabriel",
       "donate": "https://tiltify.com/+thegremlinsquad/12-days-of-gremlins",
       "sticker": "stickers/lunar.png?v=c26db41e5af8"
+    },
+    {
+      "name": "Mitchie",
+      "game": "Fallout",
+      "start": "2026-12-09T03:00:00+00:00",
+      "twitch": "https://www.twitch.tv/mitchiehano",
+      "donate": "https://tiltify.com/@mitchiehano/mitchiehano12daysofgremlins",
+      "sticker": "stickers/mitchie.png?v=93dc7806b7cd"
     },
     {
       "name": "EmpressHedley",
