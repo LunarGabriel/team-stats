@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-10T15:12:13.254838+00:00",
+  "generated": "2026-12-10T21:42:29.893991+00:00",
   "events": [
     {
       "title": "Magic the Gathering: Commander Night",
@@ -163,14 +163,6 @@
       "twitch": "https://www.twitch.tv/blkspidey",
       "donate": "https://tiltify.com/@blkspidey/fundraiser-for-12-days-of-streaming-2026",
       "sticker": "stickers/spidey.png?v=2fe5f9e39886"
-    },
-    {
-      "name": "Ted",
-      "game": "Dead by Daylight",
-      "start": "2026-12-12T00:00:00+00:00",
-      "twitch": "https://www.twitch.tv/tedturtle21",
-      "donate": "https://tiltify.com/@tedturtle21/fundraiser-for-12-days-of-streaming-2026",
-      "sticker": "stickers/ted.png?v=b8d39346f970"
     },
     {
       "name": "forgemaster_nyrissa",
