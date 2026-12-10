@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-10T12:42:13.522704+00:00",
+  "generated": "2026-12-10T13:09:34.638454+00:00",
   "events": [
     {
       "title": "Magic the Gathering: Commander Night",
@@ -18,21 +18,6 @@
   ],
   "charity_streams": [
     {
-      "name": "Tempest",
-      "game": "Two Point Museum",
-      "start": "2026-12-10T01:00:00+00:00",
-      "twitch": "https://www.twitch.tv/TempestSenseiCH",
-      "donate": "https://tiltify.com/+thegremlinsquad/12-days-of-gremlins",
-      "sticker": "stickers/tempest.png?v=3dfa33904cda"
-    },
-    {
-      "name": "Sulphuros Samsara",
-      "game": "Inscryption - Kaycee's Mod",
-      "start": "2026-12-10T01:00:00+00:00",
-      "twitch": "https://www.twitch.tv/sulphuros_samsara",
-      "donate": "https://tiltify.com/@sulphuros/sulphuros-samsaras-12-days-of-streaming"
-    },
-    {
       "name": "Mitchie",
       "game": "Dreamlight Valley",
       "start": "2026-12-10T02:00:00+00:00",
@@ -47,13 +32,6 @@
       "twitch": "https://www.twitch.tv/rayedemon",
       "donate": "https://tiltify.com/@rayedemon/12-days-of-gremlins",
       "sticker": "stickers/raye.png?v=92eea957c092"
-    },
-    {
-      "name": "Coder",
-      "game": "RainCode+",
-      "start": "2026-12-10T19:00:00+00:00",
-      "twitch": "https://www.twitch.tv/codersv3",
-      "donate": "https://tiltify.com/@codersv3/12-days-of-gremlins-codersv3s-campaign"
     },
     {
       "name": "EmpressHedley",
@@ -109,6 +87,13 @@
       "twitch": "https://www.twitch.tv/alklaine",
       "donate": "https://tiltify.com/@alklaine/alks-12-days-of-gremlins",
       "sticker": "stickers/alk.png?v=fb3bb329e987"
+    },
+    {
+      "name": "Coder",
+      "game": "R.E.P.O",
+      "start": "2026-12-11T00:00:00+00:00",
+      "twitch": "https://www.twitch.tv/codersv3",
+      "donate": "https://tiltify.com/@codersv3/12-days-of-gremlins-codersv3s-campaign"
     },
     {
       "name": "forgemaster_nyrissa",
