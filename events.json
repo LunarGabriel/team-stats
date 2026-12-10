@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-10T05:12:13.355610+00:00",
+  "generated": "2026-12-10T07:20:27.236170+00:00",
   "events": [
     {
       "title": "Magic the Gathering: Commander Night",
@@ -172,14 +172,6 @@
       "donate": "https://tiltify.com/@sulphuros/sulphuros-samsaras-12-days-of-streaming"
     },
     {
-      "name": "Lunar",
-      "game": "Bloodborne",
-      "start": "2026-12-11T02:30:00+00:00",
-      "twitch": "https://www.twitch.tv/lunargabriel",
-      "donate": "https://tiltify.com/+thegremlinsquad/12-days-of-gremlins",
-      "sticker": "stickers/lunar.png?v=c26db41e5af8"
-    },
-    {
       "name": "Mitchie",
       "game": "Paleo Pines",
       "start": "2026-12-11T03:00:00+00:00",
@@ -281,14 +273,6 @@
       "sticker": "stickers/alk.png?v=fb3bb329e987"
     },
     {
-      "name": "Lunar",
-      "game": "Bloodborne",
-      "start": "2026-12-12T02:30:00+00:00",
-      "twitch": "https://www.twitch.tv/lunargabriel",
-      "donate": "https://tiltify.com/+thegremlinsquad/12-days-of-gremlins",
-      "sticker": "stickers/lunar.png?v=c26db41e5af8"
-    },
-    {
       "name": "Mitchie",
       "game": "Art",
       "start": "2026-12-12T03:00:00+00:00",
@@ -356,14 +340,6 @@
       "twitch": "https://www.twitch.tv/blkspidey",
       "donate": "https://tiltify.com/@blkspidey/fundraiser-for-12-days-of-streaming-2026",
       "sticker": "stickers/spidey.png?v=2fe5f9e39886"
-    },
-    {
-      "name": "Lunar",
-      "game": "Bloodborne",
-      "start": "2026-12-13T02:30:00+00:00",
-      "twitch": "https://www.twitch.tv/lunargabriel",
-      "donate": "https://tiltify.com/+thegremlinsquad/12-days-of-gremlins",
-      "sticker": "stickers/lunar.png?v=c26db41e5af8"
     },
     {
       "name": "Mitchie",
