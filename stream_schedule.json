@@ -1,20 +1,6 @@
 {
   "events": [
     {
-      "id": "58efad3e-20261207",
-      "game": "Project Zomboid",
-      "title": "Zomboid with the Squad!",
-      "kind": "collab",
-      "start": "2026-12-07T20:00:00-06:00",
-      "end": "2026-12-08T01:00:00-06:00",
-      "stickers": [
-        "stickers/Nimmy.png",
-        "stickers/Raye.png",
-        "stickers/Mr. P.png",
-        "stickers/Grave.png"
-      ]
-    },
-    {
       "id": "58efad3e-20261214",
       "game": "Project Zomboid",
       "title": "Zomboid with the Squad!",
@@ -105,6 +91,20 @@
       "kind": "collab",
       "start": "2027-01-25T20:00:00-06:00",
       "end": "2027-01-26T01:00:00-06:00",
+      "stickers": [
+        "stickers/Nimmy.png",
+        "stickers/Raye.png",
+        "stickers/Mr. P.png",
+        "stickers/Grave.png"
+      ]
+    },
+    {
+      "id": "58efad3e-20270201",
+      "game": "Project Zomboid",
+      "title": "Zomboid with the Squad!",
+      "kind": "collab",
+      "start": "2027-02-01T20:00:00-06:00",
+      "end": "2027-02-02T01:00:00-06:00",
       "stickers": [
         "stickers/Nimmy.png",
         "stickers/Raye.png",
