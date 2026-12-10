@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-10T12:12:13.350059+00:00",
+  "generated": "2026-12-10T12:42:13.522704+00:00",
   "events": [
     {
       "title": "Magic the Gathering: Commander Night",
@@ -17,13 +17,6 @@
     }
   ],
   "charity_streams": [
-    {
-      "name": "forgemaster_nyrissa",
-      "game": "Moomintroll: Winter's Warmth",
-      "start": "2026-12-10T00:30:00+00:00",
-      "twitch": "https://www.twitch.tv/forgemaster_nyrissa",
-      "donate": "https://tiltify.com/@forgemaster-nyrissa/12-days-of-streaming-2026-for-starlight-childrens-foundation"
-    },
     {
       "name": "Tempest",
       "game": "Two Point Museum",
