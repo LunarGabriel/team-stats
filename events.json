@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-10T00:04:47.261503+00:00",
+  "generated": "2026-12-10T05:12:13.355610+00:00",
   "events": [
     {
       "title": "Magic the Gathering: Commander Night",
@@ -17,13 +17,6 @@
     }
   ],
   "charity_streams": [
-    {
-      "name": "EmpressHedley",
-      "game": "It takes two",
-      "start": "2026-12-09T17:00:00+00:00",
-      "twitch": "https://www.twitch.tv/empresshedley",
-      "donate": "https://tiltify.com/@EmpressHedley"
-    },
     {
       "name": "Ami",
       "game": "Trails in the Sky 2nd Chapter",
