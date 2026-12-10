@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10T17:48:03.453656+00:00",
+  "updated": "2026-12-10T23:48:02.071060+00:00",
   "week": "2026-W50",
   "main_url": "https://store.steampowered.com/wishlist/id/LunarGabriel/",
   "total": 12,
@@ -8,9 +8,9 @@
       "name": "Nomad Drive",
       "url": "https://store.steampowered.com/app/2223980/",
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2223980/433d5727162af686f0e7d56de539f8476fb0cf0e/header.jpg?t=1793667805",
-      "price": "$14.99",
-      "original": null,
-      "discount": 0
+      "price": "$11.99",
+      "original": "$14.99",
+      "discount": 20
     },
     {
       "name": "Broke Wizards",
