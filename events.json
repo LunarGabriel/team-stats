@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-11T13:02:52.052083+00:00",
+  "generated": "2026-12-11T15:02:51.999564+00:00",
   "events": [
     {
       "title": "Magic the Gathering: Commander Night",
@@ -17,14 +17,6 @@
     }
   ],
   "charity_streams": [
-    {
-      "name": "Mitchie",
-      "game": "Paleo Pines",
-      "start": "2026-12-11T03:00:00+00:00",
-      "twitch": "https://www.twitch.tv/mitchiehano",
-      "donate": "https://tiltify.com/@mitchiehano/mitchiehano12daysofgremlins",
-      "sticker": "stickers/mitchie.png?v=93dc7806b7cd"
-    },
     {
       "name": "Dragonfly",
       "game": "Music",
