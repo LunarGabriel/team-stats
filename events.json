@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-11T12:32:52.614676+00:00",
+  "generated": "2026-12-11T13:02:52.052083+00:00",
   "events": [
     {
       "title": "Magic the Gathering: Commander Night",
@@ -17,21 +17,6 @@
     }
   ],
   "charity_streams": [
-    {
-      "name": "Tempest",
-      "game": "Stardew Valley",
-      "start": "2026-12-11T01:00:00+00:00",
-      "twitch": "https://www.twitch.tv/TempestSenseiCH",
-      "donate": "https://tiltify.com/+thegremlinsquad/12-days-of-gremlins",
-      "sticker": "stickers/tempest.png?v=3dfa33904cda"
-    },
-    {
-      "name": "Sulphuros Samsara",
-      "game": "Soul Axiom Rebooted",
-      "start": "2026-12-11T01:00:00+00:00",
-      "twitch": "https://www.twitch.tv/sulphuros_samsara",
-      "donate": "https://tiltify.com/@sulphuros/sulphuros-samsaras-12-days-of-streaming"
-    },
     {
       "name": "Mitchie",
       "game": "Paleo Pines",
