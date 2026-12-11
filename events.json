@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-11T11:02:52.084935+00:00",
+  "generated": "2026-12-11T12:02:52.025847+00:00",
   "events": [
     {
       "title": "Magic the Gathering: Commander Night",
@@ -17,61 +17,6 @@
     }
   ],
   "charity_streams": [
-    {
-      "name": "Fretty",
-      "game": "American Truck Simulator",
-      "start": "2026-12-11T00:00:00+00:00",
-      "twitch": "https://www.twitch.tv/frettyvt",
-      "donate": "https://tiltify.com/+thegremlinsquad/12-days-of-gremlins",
-      "sticker": "stickers/fretty.png?v=133bb75a10a1"
-    },
-    {
-      "name": "Grave",
-      "game": "The Game Awards!",
-      "start": "2026-12-11T00:00:00+00:00",
-      "twitch": "https://www.twitch.tv/grave_phase",
-      "donate": "https://tiltify.com/@grave-phase/12-days-of-grave",
-      "sticker": "stickers/grave.png?v=f42506573bd0"
-    },
-    {
-      "name": "Spidey",
-      "game": "Gunfire Reborn/LORT",
-      "start": "2026-12-11T00:00:00+00:00",
-      "twitch": "https://www.twitch.tv/blkspidey",
-      "donate": "https://tiltify.com/@blkspidey/fundraiser-for-12-days-of-streaming-2026",
-      "sticker": "stickers/spidey.png?v=2fe5f9e39886"
-    },
-    {
-      "name": "Dragonfly",
-      "game": "Silksong",
-      "start": "2026-12-11T00:00:00+00:00",
-      "twitch": "https://www.twitch.tv/ijdragonfly",
-      "donate": "https://tiltify.com/+thegremlinsquad/12-days-of-gremlins",
-      "sticker": "stickers/dragonfly.png?v=8e71474e4b99"
-    },
-    {
-      "name": "Ted",
-      "game": "Final Fantasy VII Remake",
-      "start": "2026-12-11T00:00:00+00:00",
-      "twitch": "https://www.twitch.tv/tedturtle21",
-      "donate": "https://tiltify.com/@tedturtle21/fundraiser-for-12-days-of-streaming-2026",
-      "sticker": "stickers/ted.png?v=b8d39346f970"
-    },
-    {
-      "name": "Alk",
-      "game": "The Game Awars w/ Grave!",
-      "start": "2026-12-11T00:00:00+00:00",
-      "twitch": "https://www.twitch.tv/alklaine",
-      "donate": "https://tiltify.com/@alklaine/alks-12-days-of-gremlins",
-      "sticker": "stickers/alk.png?v=fb3bb329e987"
-    },
-    {
-      "name": "Coder",
-      "game": "R.E.P.O",
-      "start": "2026-12-11T00:00:00+00:00",
-      "twitch": "https://www.twitch.tv/codersv3",
-      "donate": "https://tiltify.com/@codersv3/12-days-of-gremlins-codersv3s-campaign"
-    },
     {
       "name": "forgemaster_nyrissa",
       "game": "Moomintroll: Winter's Warmth",
