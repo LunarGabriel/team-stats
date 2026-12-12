@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-12T02:07:02.638788+00:00",
+  "generated": "2026-12-12T02:44:00.169782+00:00",
   "events": [
     {
       "title": "Magic the Gathering: Commander Night",
@@ -93,14 +93,6 @@
       "twitch": "https://www.twitch.tv/alklaine",
       "donate": "https://tiltify.com/@alklaine/alks-12-days-of-gremlins",
       "sticker": "stickers/alk.png?v=fb3bb329e987"
-    },
-    {
-      "name": "Mitchie",
-      "game": "Art",
-      "start": "2026-12-12T03:00:00+00:00",
-      "twitch": "https://www.twitch.tv/mitchiehano",
-      "donate": "https://tiltify.com/@mitchiehano/mitchiehano12daysofgremlins",
-      "sticker": "stickers/mitchie.png?v=93dc7806b7cd"
     },
     {
       "name": "Dorka",
