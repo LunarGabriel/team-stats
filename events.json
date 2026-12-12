@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-12T09:02:52.409723+00:00",
+  "generated": "2026-12-12T11:02:52.230026+00:00",
   "events": [
     {
       "title": "Magic the Gathering: Commander Night",
@@ -17,21 +17,6 @@
     }
   ],
   "charity_streams": [
-    {
-      "name": "Raye",
-      "game": "REPO",
-      "start": "2026-12-11T23:00:00+00:00",
-      "twitch": "https://www.twitch.tv/rayedemon",
-      "donate": "https://tiltify.com/@rayedemon/12-days-of-gremlins",
-      "sticker": "stickers/raye.png?v=92eea957c092"
-    },
-    {
-      "name": "EmpressHedley",
-      "game": "meccha chameleon",
-      "start": "2026-12-11T23:00:00+00:00",
-      "twitch": "https://www.twitch.tv/empresshedley",
-      "donate": "https://tiltify.com/@EmpressHedley"
-    },
     {
       "name": "Fretty",
       "game": "American Truck Simulator",
