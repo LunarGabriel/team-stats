@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-12T03:02:52.030367+00:00",
+  "generated": "2026-12-12T09:02:52.409723+00:00",
   "events": [
     {
       "title": "Magic the Gathering: Commander Night",
@@ -17,14 +17,6 @@
     }
   ],
   "charity_streams": [
-    {
-      "name": "Dorka",
-      "game": "Crimson Snow",
-      "start": "2026-12-11T21:00:00+00:00",
-      "twitch": "https://www.twitch.tv/asesinatheorca",
-      "donate": "https://tiltify.com/@asesina-the-dorka/12-days-of-dorkas",
-      "sticker": "stickers/dorka.png?v=c8e895e71344"
-    },
     {
       "name": "Raye",
       "game": "REPO",
