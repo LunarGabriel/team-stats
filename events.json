@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-11T15:02:51.999564+00:00",
+  "generated": "2026-12-12T00:19:08.435751+00:00",
   "events": [
     {
       "title": "Magic the Gathering: Commander Night",
@@ -78,14 +78,6 @@
       "start": "2026-12-12T00:30:00+00:00",
       "twitch": "https://www.twitch.tv/forgemaster_nyrissa",
       "donate": "https://tiltify.com/@forgemaster-nyrissa/12-days-of-streaming-2026-for-starlight-childrens-foundation"
-    },
-    {
-      "name": "Tempest",
-      "game": "Stardew Valley",
-      "start": "2026-12-12T01:00:00+00:00",
-      "twitch": "https://www.twitch.tv/TempestSenseiCH",
-      "donate": "https://tiltify.com/+thegremlinsquad/12-days-of-gremlins",
-      "sticker": "stickers/tempest.png?v=3dfa33904cda"
     },
     {
       "name": "Sulphuros Samsara",
