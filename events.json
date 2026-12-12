@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-12T12:02:52.162173+00:00",
+  "generated": "2026-12-12T12:32:52.083112+00:00",
   "events": [
     {
       "title": "Magic the Gathering: Commander Night",
@@ -17,13 +17,6 @@
     }
   ],
   "charity_streams": [
-    {
-      "name": "forgemaster_nyrissa",
-      "game": "Community Valheim!",
-      "start": "2026-12-12T00:30:00+00:00",
-      "twitch": "https://www.twitch.tv/forgemaster_nyrissa",
-      "donate": "https://tiltify.com/@forgemaster-nyrissa/12-days-of-streaming-2026-for-starlight-childrens-foundation"
-    },
     {
       "name": "Sulphuros Samsara",
       "game": "Soul Axiom Rebooted",
