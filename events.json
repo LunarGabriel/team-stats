@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-12T11:02:52.230026+00:00",
+  "generated": "2026-12-12T12:02:52.162173+00:00",
   "events": [
     {
       "title": "Magic the Gathering: Commander Night",
@@ -17,30 +17,6 @@
     }
   ],
   "charity_streams": [
-    {
-      "name": "Fretty",
-      "game": "American Truck Simulator",
-      "start": "2026-12-12T00:00:00+00:00",
-      "twitch": "https://www.twitch.tv/frettyvt",
-      "donate": "https://tiltify.com/+thegremlinsquad/12-days-of-gremlins",
-      "sticker": "stickers/fretty.png?v=133bb75a10a1"
-    },
-    {
-      "name": "Grave",
-      "game": "Geno Kids",
-      "start": "2026-12-12T00:00:00+00:00",
-      "twitch": "https://www.twitch.tv/grave_phase",
-      "donate": "https://tiltify.com/@grave-phase/12-days-of-grave",
-      "sticker": "stickers/grave.png?v=f42506573bd0"
-    },
-    {
-      "name": "Spidey",
-      "game": "Abyssus",
-      "start": "2026-12-12T00:00:00+00:00",
-      "twitch": "https://www.twitch.tv/blkspidey",
-      "donate": "https://tiltify.com/@blkspidey/fundraiser-for-12-days-of-streaming-2026",
-      "sticker": "stickers/spidey.png?v=2fe5f9e39886"
-    },
     {
       "name": "forgemaster_nyrissa",
       "game": "Community Valheim!",
