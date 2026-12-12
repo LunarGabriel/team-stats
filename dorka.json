@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11T05:17:42.077949+00:00",
+  "updated": "2026-12-12T05:17:42.101422+00:00",
   "totals": {
     "twitch": 913,
     "youtube": 13700,
@@ -8,7 +8,7 @@
     "tiktok": 3148,
     "all": 19848
   },
-  "growth_7d": 10,
+  "growth_7d": 8,
   "avg_twitch_viewers": 7,
   "avg_youtube_shorts_views": 657
 }
