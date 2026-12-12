@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-12T12:32:52.083112+00:00",
+  "generated": "2026-12-12T13:02:52.164998+00:00",
   "events": [
     {
       "title": "Magic the Gathering: Commander Night",
@@ -17,21 +17,6 @@
     }
   ],
   "charity_streams": [
-    {
-      "name": "Sulphuros Samsara",
-      "game": "Soul Axiom Rebooted",
-      "start": "2026-12-12T01:00:00+00:00",
-      "twitch": "https://www.twitch.tv/sulphuros_samsara",
-      "donate": "https://tiltify.com/@sulphuros/sulphuros-samsaras-12-days-of-streaming"
-    },
-    {
-      "name": "Alk",
-      "game": "MS Paint Stream",
-      "start": "2026-12-12T01:00:00+00:00",
-      "twitch": "https://www.twitch.tv/alklaine",
-      "donate": "https://tiltify.com/@alklaine/alks-12-days-of-gremlins",
-      "sticker": "stickers/alk.png?v=fb3bb329e987"
-    },
     {
       "name": "Dorka",
       "game": "Generation Zero 1 Vs 3",
