@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-12T00:19:08.435751+00:00",
+  "generated": "2026-12-12T02:07:02.638788+00:00",
   "events": [
     {
       "title": "Magic the Gathering: Commander Night",
@@ -101,13 +101,6 @@
       "twitch": "https://www.twitch.tv/mitchiehano",
       "donate": "https://tiltify.com/@mitchiehano/mitchiehano12daysofgremlins",
       "sticker": "stickers/mitchie.png?v=93dc7806b7cd"
-    },
-    {
-      "name": "Coder",
-      "game": "Game/Incentive Day!",
-      "start": "2026-12-12T15:00:00+00:00",
-      "twitch": "https://www.twitch.tv/codersv3",
-      "donate": "https://tiltify.com/@codersv3/12-days-of-gremlins-codersv3s-campaign"
     },
     {
       "name": "Dorka",
