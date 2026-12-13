@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-13T09:06:18.614028+00:00",
+  "generated": "2026-12-13T10:06:18.488890+00:00",
   "events": [
     {
       "title": "Magic the Gathering: Commander Night",
@@ -17,14 +17,6 @@
     }
   ],
   "charity_streams": [
-    {
-      "name": "Ted",
-      "game": "No Man's Sky",
-      "start": "2026-12-12T22:00:00+00:00",
-      "twitch": "https://www.twitch.tv/tedturtle21",
-      "donate": "https://tiltify.com/@tedturtle21/fundraiser-for-12-days-of-streaming-2026",
-      "sticker": "stickers/ted.png?v=b8d39346f970"
-    },
     {
       "name": "EmpressHedley",
       "game": "among us",
