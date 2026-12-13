@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-13T15:06:18.587969+00:00",
+  "generated": "2026-12-13T17:06:18.536100+00:00",
   "events": [
     {
       "title": "Magic the Gathering: Commander Night",
@@ -16,14 +16,5 @@
       "image": "https://cdn.discordapp.com/guild-events/1579732287648436255/c0e14385b7256a8413e9e557d30ddb0a.png?size=512"
     }
   ],
-  "charity_streams": [
-    {
-      "name": "Grave",
-      "game": "RV There Yet",
-      "start": "2026-12-13T05:00:00+00:00",
-      "twitch": "https://www.twitch.tv/grave_phase",
-      "donate": "https://tiltify.com/@grave-phase/12-days-of-grave",
-      "sticker": "stickers/grave.png?v=f42506573bd0"
-    }
-  ]
+  "charity_streams": []
 }
