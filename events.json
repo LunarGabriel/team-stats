@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-13T00:39:11.630969+00:00",
+  "generated": "2026-12-13T09:06:18.614028+00:00",
   "events": [
     {
       "title": "Magic the Gathering: Commander Night",
@@ -17,22 +17,6 @@
     }
   ],
   "charity_streams": [
-    {
-      "name": "Dorka",
-      "game": "Generation Zero 1 Vs 3",
-      "start": "2026-12-12T21:00:00+00:00",
-      "twitch": "https://www.twitch.tv/asesinatheorca",
-      "donate": "https://tiltify.com/@asesina-the-dorka/12-days-of-dorkas",
-      "sticker": "stickers/dorka.png?v=c8e895e71344"
-    },
-    {
-      "name": "Raye",
-      "game": "Two Point Hospital",
-      "start": "2026-12-12T21:00:00+00:00",
-      "twitch": "https://www.twitch.tv/rayedemon",
-      "donate": "https://tiltify.com/@rayedemon/12-days-of-gremlins",
-      "sticker": "stickers/raye.png?v=92eea957c092"
-    },
     {
       "name": "Ted",
       "game": "No Man's Sky",
