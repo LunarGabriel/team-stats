@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-13T12:06:18.519741+00:00",
+  "generated": "2026-12-13T12:51:18.325394+00:00",
   "events": [
     {
       "title": "Magic the Gathering: Commander Night",
@@ -17,14 +17,6 @@
     }
   ],
   "charity_streams": [
-    {
-      "name": "Ami",
-      "game": "Special Events - Surprise Reveal~!",
-      "start": "2026-12-13T00:45:00+00:00",
-      "twitch": "https://www.twitch.tv/luckyamulet",
-      "donate": "https://tiltify.com/@luckyamulet/fundraiser-for-12-days-of-streaming-2026",
-      "sticker": "stickers/ami.png?v=03741bde9474"
-    },
     {
       "name": "Sulphuros Samsara",
       "game": "Soul Axiom Rebooted",
