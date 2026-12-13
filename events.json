@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-13T12:51:18.325394+00:00",
+  "generated": "2026-12-13T13:06:18.657873+00:00",
   "events": [
     {
       "title": "Magic the Gathering: Commander Night",
@@ -17,13 +17,6 @@
     }
   ],
   "charity_streams": [
-    {
-      "name": "Sulphuros Samsara",
-      "game": "Soul Axiom Rebooted",
-      "start": "2026-12-13T01:00:00+00:00",
-      "twitch": "https://www.twitch.tv/sulphuros_samsara",
-      "donate": "https://tiltify.com/@sulphuros/sulphuros-samsaras-12-days-of-streaming"
-    },
     {
       "name": "Spidey",
       "game": "Gravhounds",
