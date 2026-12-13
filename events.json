@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-13T14:06:18.798358+00:00",
+  "generated": "2026-12-13T15:06:18.587969+00:00",
   "events": [
     {
       "title": "Magic the Gathering: Commander Night",
@@ -17,14 +17,6 @@
     }
   ],
   "charity_streams": [
-    {
-      "name": "Mitchie",
-      "game": "Milestone Stream",
-      "start": "2026-12-13T03:00:00+00:00",
-      "twitch": "https://www.twitch.tv/mitchiehano",
-      "donate": "https://tiltify.com/@mitchiehano/mitchiehano12daysofgremlins",
-      "sticker": "stickers/mitchie.png?v=93dc7806b7cd"
-    },
     {
       "name": "Grave",
       "game": "RV There Yet",
