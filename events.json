@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-13T13:06:18.657873+00:00",
+  "generated": "2026-12-13T14:06:18.798358+00:00",
   "events": [
     {
       "title": "Magic the Gathering: Commander Night",
@@ -17,14 +17,6 @@
     }
   ],
   "charity_streams": [
-    {
-      "name": "Spidey",
-      "game": "Gravhounds",
-      "start": "2026-12-13T02:00:00+00:00",
-      "twitch": "https://www.twitch.tv/blkspidey",
-      "donate": "https://tiltify.com/@blkspidey/fundraiser-for-12-days-of-streaming-2026",
-      "sticker": "stickers/spidey.png?v=2fe5f9e39886"
-    },
     {
       "name": "Mitchie",
       "game": "Milestone Stream",
