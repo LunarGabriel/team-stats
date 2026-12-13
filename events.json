@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-13T11:06:18.687916+00:00",
+  "generated": "2026-12-13T12:06:18.519741+00:00",
   "events": [
     {
       "title": "Magic the Gathering: Commander Night",
@@ -17,14 +17,6 @@
     }
   ],
   "charity_streams": [
-    {
-      "name": "Dragonfly",
-      "game": "Silksong",
-      "start": "2026-12-13T00:00:00+00:00",
-      "twitch": "https://www.twitch.tv/ijdragonfly",
-      "donate": "https://tiltify.com/+thegremlinsquad/12-days-of-gremlins",
-      "sticker": "stickers/dragonfly.png?v=8e71474e4b99"
-    },
     {
       "name": "Ami",
       "game": "Special Events - Surprise Reveal~!",
