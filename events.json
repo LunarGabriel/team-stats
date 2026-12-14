@@ -1,20 +1,5 @@
 {
-  "generated": "2026-12-13T17:06:18.536100+00:00",
-  "events": [
-    {
-      "title": "Magic the Gathering: Commander Night",
-      "type": "event",
-      "type_label": "Event",
-      "emoji": "📅",
-      "start": "2026-12-14T02:00:00+00:00",
-      "end": "2026-12-14T04:00:00+00:00",
-      "live": false,
-      "host": {
-        "name": "Ace 🔧",
-        "sticker": "stickers/acethemechanicvt.png?v=fa10e238c1ca"
-      },
-      "image": "https://cdn.discordapp.com/guild-events/1579732287648436255/c0e14385b7256a8413e9e557d30ddb0a.png?size=512"
-    }
-  ],
+  "generated": "2026-12-14T05:08:53.448730+00:00",
+  "events": [],
   "charity_streams": []
 }
