@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T17:36:28.451158+00:00",
+  "updated": "2026-12-16T23:36:27.494753+00:00",
   "week": "2026-W51",
   "main_url": "https://store.steampowered.com/wishlist/id/LunarGabriel/",
   "total": 12,
@@ -48,9 +48,9 @@
       "name": "The Thing: Remastered",
       "url": "https://store.steampowered.com/app/2958970/",
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2958970/header.jpg?t=1773067625",
-      "price": "$13.49",
-      "original": "$29.99",
-      "discount": 55
+      "price": "$29.99",
+      "original": null,
+      "discount": 0
     }
   ]
 }
