@@ -1,14 +1,14 @@
 {
-  "updated": "2026-12-18T07:36:08.252634+00:00",
+  "updated": "2026-12-19T07:36:08.322743+00:00",
   "totals": {
-    "twitch": 349,
+    "twitch": 350,
     "youtube": 23,
     "bluesky": 432,
     "twitter": 558,
     "tiktok": 18,
-    "all": 1380
+    "all": 1381
   },
-  "growth_7d": -3,
+  "growth_7d": -2,
   "avg_twitch_viewers": null,
   "avg_youtube_shorts_views": null
 }
