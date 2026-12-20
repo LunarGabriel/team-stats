@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T04:06:08.895360+00:00",
+  "updated": "2026-12-20T00:06:08.588326+00:00",
   "events": [
     {
       "start": "2026-12-23T00:00:00Z",
@@ -229,6 +229,13 @@
       "start": "2027-02-17T00:00:00Z",
       "game": "Dead by Daylight",
       "title": "",
+      "kind": "solo",
+      "stickers": []
+    },
+    {
+      "start": "2027-02-18T00:00:00Z",
+      "game": "Winter Whiskers",
+      "title": "Are You Ready to Get Cozy? ",
       "kind": "solo",
       "stickers": []
     }
