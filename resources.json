@@ -1,6 +1,20 @@
 {
-  "updated": "2026-12-05T21:10:04.386066+00:00",
+  "updated": "2026-12-22T18:30:52.084333+00:00",
   "resources": [
+    {
+      "name": "Free Twitch Panel Bases",
+      "creator": "",
+      "url": "https://ko-fi.com/s/650a3da270",
+      "image": "https://raw.githubusercontent.com/LunarGabriel/team-stats/main/resource_images/1584999467998912583.png?v=1797963731",
+      "image_alt": "",
+      "tags": [
+        "Art Bases",
+        "Panels/Badges/Etc"
+      ],
+      "price": "Free",
+      "shop": "Ko-fi",
+      "posted": "2026-12-22T18:22:01.037000+00:00"
+    },
     {
       "name": "Free Elegant Chat Widget",
       "creator": "",
