@@ -1,20 +1,5 @@
 {
-  "generated": "2026-12-16T06:02:12.926321+00:00",
-  "events": [
-    {
-      "title": "🎬 Movie Night – Christmas Movie Marathon",
-      "type": "movie_night",
-      "type_label": "Movie Night",
-      "emoji": "🎬",
-      "start": "2026-12-21T22:00:00+00:00",
-      "end": "2026-12-22T00:00:00+00:00",
-      "live": false,
-      "host": {
-        "name": "Tempest",
-        "twitch": "https://www.twitch.tv/TempestSenseiCH",
-        "sticker": "stickers/tempest.png?v=3dfa33904cda"
-      }
-    }
-  ],
+  "generated": "2026-12-22T06:04:26.502292+00:00",
+  "events": [],
   "charity_streams": []
 }
