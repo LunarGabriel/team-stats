@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25T02:06:10.405654+00:00",
+  "updated": "2026-12-26T00:06:08.807183+00:00",
   "events": [
     {
       "start": "2026-12-26T00:00:00Z",
@@ -227,6 +227,13 @@
     },
     {
       "start": "2027-02-20T00:00:00Z",
+      "game": "Dead by Daylight",
+      "title": "",
+      "kind": "solo",
+      "stickers": []
+    },
+    {
+      "start": "2027-02-24T00:00:00Z",
       "game": "Dead by Daylight",
       "title": "",
       "kind": "solo",
