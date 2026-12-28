@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27T00:09:58.441837+00:00",
+  "updated": "2026-12-28T00:09:58.482758+00:00",
   "events": [
     {
       "start": "2026-12-30T00:00:00Z",
@@ -236,6 +236,13 @@
       "start": "2027-02-25T00:00:00Z",
       "game": "Winter Whiskers",
       "title": "Are You Ready to Get Cozy? ",
+      "kind": "solo",
+      "stickers": []
+    },
+    {
+      "start": "2027-02-26T00:00:00Z",
+      "game": "FINAL FANTASY VII REMAKE",
+      "title": "",
       "kind": "solo",
       "stickers": []
     }
