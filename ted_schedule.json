@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28T07:44:02.048089+00:00",
+  "updated": "2026-12-29T00:13:59.970266+00:00",
   "events": [
     {
       "start": "2026-12-30T00:00:00Z",
@@ -242,6 +242,13 @@
     {
       "start": "2027-02-26T00:00:00Z",
       "game": "FINAL FANTASY VII REMAKE",
+      "title": "",
+      "kind": "solo",
+      "stickers": []
+    },
+    {
+      "start": "2027-02-27T00:00:00Z",
+      "game": "Dead by Daylight",
       "title": "",
       "kind": "solo",
       "stickers": []
