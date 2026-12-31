@@ -41,6 +41,15 @@
       "stickers": [
         "stickers/Raye.png"
       ]
+    },
+    {
+      "id": "d31c46ff-20270123",
+      "game": "Golf with your Friends",
+      "title": "Golfing with Gremlins!",
+      "kind": "solo",
+      "start": "2027-01-23T21:00:00-06:00",
+      "end": "2027-01-23T23:00:00-06:00",
+      "stickers": []
     }
   ]
 }
