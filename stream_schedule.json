@@ -32,6 +32,19 @@
       "stickers": []
     },
     {
+      "id": "f3c70fe3-20270107",
+      "game": "Dying Light",
+      "title": "Starting up Dying Light!",
+      "kind": "collab",
+      "start": "2027-01-07T20:00:00-06:00",
+      "end": "2027-01-07T22:00:00-06:00",
+      "stickers": [
+        "stickers/Cross.png",
+        "stickers/SoulstoneVT.png",
+        "stickers/Lux.png"
+      ]
+    },
+    {
       "id": "98fae6ed-20270109",
       "game": "Resident Evil 2",
       "title": "Raccoon City time again!",
