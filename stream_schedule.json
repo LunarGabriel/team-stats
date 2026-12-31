@@ -21,6 +21,15 @@
         "stickers/valortheenigma.png",
         "stickers/Rockr.png"
       ]
+    },
+    {
+      "id": "5cffb128-20270103",
+      "game": "Resident Evil 2",
+      "title": "How far will I get today?",
+      "kind": "solo",
+      "start": "2027-01-03T18:00:00-06:00",
+      "end": "2027-01-03T20:00:00-06:00",
+      "stickers": []
     }
   ]
 }
