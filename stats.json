@@ -1,13 +1,13 @@
 {
-  "updated": "2026-12-31T10:14:00.264417+00:00",
+  "updated": "2027-01-01T10:14:00.443987+00:00",
   "totals": {
-    "twitch": 27221,
-    "youtube": 20422,
-    "bluesky": 17360,
+    "twitch": 27228,
+    "youtube": 20421,
+    "bluesky": 17368,
     "twitter": 18751,
-    "tiktok": 9814,
-    "all": 93568
+    "tiktok": 9816,
+    "all": 93584
   },
   "members": 38,
-  "growth_7d": 34
+  "growth_7d": 52
 }
